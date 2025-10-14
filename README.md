@@ -29,6 +29,18 @@ Like `awesome-developer-streams`? Reach out to [@bitandbang](https://twitter.com
 **PROTIP:** Search this page for subjects you'd be interested in watching live, like JavaScript, DataViz, IoT, Rust, and so on. You'll get an index of streamers relevant to your interests–be sure to follow them! ❤️
 
 ---
+## JSON Data
+
+This repository includes a JSON formatted version of the streamer data in [`streamers.json`](streamers.json). This file contains structured data for all streamers including:
+- Name/handle
+- Topics and technologies they stream
+- Streaming platforms with links
+- Languages spoken during streams
+- Social media and other links
+
+The JSON file can be used to build applications that search, filter, and display the streamer data. A JSON schema is available in [`streamers.schema.json`](streamers.schema.json).
+
+---
 NEW: Be sure to check out the [Twitch directory listings](#twitch) at the end
 
 ---
