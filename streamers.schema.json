@@ -1,0 +1,78 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/groversaurus/awesome-developer-streams/streamers.schema.json",
+  "title": "Awesome Developer Streams",
+  "description": "JSON formatted version of the awesome-developer-streams README.md",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "Version of the JSON schema"
+    },
+    "generated": {
+      "type": "string",
+      "description": "Date when the JSON was generated (YYYY-MM-DD)"
+    },
+    "source": {
+      "type": "string",
+      "format": "uri",
+      "description": "Source repository URL"
+    },
+    "streamers": {
+      "type": "array",
+      "description": "Array of developer streamers",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name or handle of the streamer"
+          },
+          "topics": {
+            "type": "array",
+            "description": "Topics and technologies the streamer covers",
+            "items": {
+              "type": "string"
+            }
+          },
+          "streaming_platforms": {
+            "type": "array",
+            "description": "Platforms where the streamer broadcasts",
+            "items": {
+              "type": "object",
+              "properties": {
+                "platform": {
+                  "type": "string",
+                  "description": "Name of the streaming platform (e.g., Twitch, YouTube)"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "description": "URL to the streamer's channel on this platform"
+                }
+              },
+              "required": ["platform", "url"]
+            }
+          },
+          "languages": {
+            "type": "array",
+            "description": "Languages spoken during the stream",
+            "items": {
+              "type": "string"
+            }
+          },
+          "links": {
+            "type": "object",
+            "description": "Additional links to the streamer's social media and websites",
+            "additionalProperties": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        },
+        "required": ["name", "topics", "streaming_platforms", "languages", "links"]
+      }
+    }
+  },
+  "required": ["version", "generated", "source", "streamers"]
+}

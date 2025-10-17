@@ -1,0 +1,5466 @@
+{
+  "version": "1.0",
+  "generated": "2025-10-14",
+  "source": "https://github.com/groversaurus/awesome-developer-streams",
+  "streamers": [
+    {
+      "name": "The 6 Figure Developer",
+      "topics": [
+        "The 6 Figure Developer podcast is a podcast by [John Callway](#john-callaway)",
+        "C# and Blazor",
+        "they freqently stream their interviews with notable .NET advocates."
+      ],
+      "streaming_platforms": [],
+      "languages": [],
+      "links": {
+        "twitch": "https://twitch.tv/6figuredev"
+      }
+    },
+    {
+      "name": "Arschles",
+      "topics": [
+        "Go/Golang",
+        "Python",
+        "Javascript",
+        "Kubernetes",
+        "Helm",
+        "Cloud Native"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/arschles"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/arschles",
+        "github": "https://github.com/arschles",
+        "website": "https://arschles.com"
+      }
+    },
+    {
+      "name": "AdamLearnsLive",
+      "topics": [
+        "Node.js",
+        "JavaScript",
+        "React",
+        "Full Stack Development",
+        "Game Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/adamlearnslive"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "discord": "https://discord.gg/AdamLearns",
+        "twitter": "https://twitter.com/AdamLearnsLive",
+        "youtube": "https://youtube.com/c/AdamLearns",
+        "website": "https://adamlearns.com"
+      }
+    },
+    {
+      "name": "Adron Hall",
+      "topics": [
+        "Go/Golang",
+        "C#/dotnetcore",
+        "Node.js/JavaScript",
+        "Terraform/Infrastructure",
+        "System Hacks",
+        "Pair Programming",
+        "Heavy Metal",
+        "Systemic Development",
+        "IRL",
+        "and sometimes reports and tech news at conferences and such."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/thrashingcode/"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/channel/UCHSCXYCMOOS-VSUdRsn13GQ"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/adron",
+        "discord": "https://discord.gg/gASJah",
+        "blog": "https://compositecode.blog/"
+      }
+    },
+    {
+      "name": "Al Sweigart",
+      "topics": [
+        "Python"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/AlSweigart/"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/albert10110"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/AlSweigart",
+        "github": "https://github.com/asweigart",
+        "website": "http://alsweigart.com/"
+      }
+    },
+    {
+      "name": "Albérico Dias Barreto Filho",
+      "topics": [
+        "Twitch Extension Development",
+        "Streams Tools Development",
+        "Alexa Skills",
+        "IRL",
+        "JavaScript"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/albericod"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/bekoslove",
+        "github": "https://github.com/AlbericoD",
+        "website": "https://albericod.github.io/project/#/"
+      }
+    },
+    {
+      "name": "Alemayhu",
+      "topics": [
+        "Web Development",
+        "Imba",
+        "JavaScript"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/alemayhu"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/AAlemayhu",
+        "github": "https://github.com/aalemayhu",
+        "website": "https://alemayhu.com"
+      }
+    },
+    {
+      "name": "Alexander Simovic",
+      "topics": [
+        "Serverless",
+        "Node.js",
+        "JavaScript",
+        "Claudia.js",
+        "Chat bots",
+        "Web Development",
+        "OSS"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/simalexan"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/simalexan",
+        "github": "https://github.com/simalexan",
+        "medium": "https://medium.com/@simalexan"
+      }
+    },
+    {
+      "name": "Amos - Fasterthanlime",
+      "topics": [
+        "Rust",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/@fasterthanlime"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/fasterthanlime",
+        "github": "https://github.com/fasterthanlime",
+        "patreon": "https://fasterthanli.me/donate",
+        "website": "https://fasterthanli.me/"
+      }
+    },
+    {
+      "name": "Andrew Courter",
+      "topics": [
+        "Web development",
+        "Vim",
+        "TypeScript",
+        "Kotlin"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/exosyphon"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "youtube": "https://www.youtube.com/@ascourter",
+        "twitter": "twitter.com/exosyphon",
+        "github": "https://github.com/exosyphon",
+        "website": "https://andrewcourter.com/"
+      }
+    },
+    {
+      "name": "Andrew Kelley",
+      "topics": [
+        "Zig programming language",
+        "Compiler",
+        "LLVM",
+        "ASM"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/andrewrok"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/user/superjoe30/"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://mobile.twitter.com/andy_kelley",
+        "github": "https://github.com/andrewrk/",
+        "blog": "https://andrewkelley.me/",
+        "patreon": "https://www.patreon.com/andrewrk",
+        "website": "https://ziglang.org/"
+      }
+    },
+    {
+      "name": "Andy Li",
+      "topics": [
+        "Haxe",
+        "Web Development",
+        "Linux packaging"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/andyonthewings"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/andy_li",
+        "github": "https://github.com/andyli",
+        "blog": "https://blog.onthewings.net/",
+        "giffon": "https://giffon.io/andyli"
+      }
+    },
+    {
+      "name": "Angie Jones",
+      "topics": [
+        "Java",
+        "Web Development",
+        "Test Automation"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/user/angieluvboo"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/techgirl1908",
+        "github": "https://github.com/angiejones",
+        "linkedin": "https://www.linkedin.com/in/angiejones",
+        "website": "https://angiejones.tech"
+      }
+    },
+    {
+      "name": "Anthony Sottile",
+      "topics": [
+        "Python",
+        "linting",
+        "code formatting",
+        "testing",
+        "refactoring"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/anthonywritescode"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/codewithanthony",
+        "github": "https://github.com/asottile",
+        "youtube": "https://www.youtube.com/anthonywritescode"
+      }
+    },
+    {
+      "name": "Antonio Maiorano",
+      "topics": [
+        "Emulator Development",
+        "C++"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/daroou2"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/antoniomaiorano",
+        "github": "https://github.com/amaiorano",
+        "youtube": "https://www.youtube.com/channel/UCvGInSOEQnf2ms4n4Q9dXdQ",
+        "linkedin": "https://www.linkedin.com/in/amaiorano/"
+      }
+    },
+    {
+      "name": "Anton Kuzmenko",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/solomakerlabs"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/solomakerlabs",
+        "patreon": "https://www.patreon.com/AntonLabs",
+        "buy anton kuzmenko a coffee": "https://www.buymeacoffee.com/antonlabs",
+        "github": "https://www.github.com/antonlabs",
+        "telegram": "https://t.me/anton_dev"
+      }
+    },
+    {
+      "name": "Ardalis - Steve Smith",
+      "topics": [
+        "C#",
+        "ASP.NET Core",
+        "Clean Architecture",
+        "DDD",
+        "Design Patterns",
+        "TDD"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/ardalis"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/channel/UCkvBKVrZ_RepwX7UgfnFIUA"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/ardalis",
+        "blog": "https://ardalis.com",
+        "weekly dev tips podcast": "http://www.weeklydevtips.com/",
+        "github": "https://github.com/ardalis"
+      }
+    },
+    {
+      "name": "Armin Ronacher",
+      "topics": [
+        "Rust",
+        "maybe Python"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/themitsuhiko"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/mitsuhiko",
+        "github": "https://github.com/mitsuhiko"
+      }
+    },
+    {
+      "name": "badcop",
+      "topics": [
+        "Bash",
+        "Game Development",
+        "Godot",
+        "Variety programming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/badcop_"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/badcop_",
+        "github": "https://github.com/cgsdev0",
+        "youtube": "https://www.youtube.com/@bashcop"
+      }
+    },
+    {
+      "name": "Baggers",
+      "topics": [
+        "Graphics Programming (GPU",
+        "OpenGL)",
+        "Game Development",
+        "Common Lisp tutorials"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/baggers___"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/TheBaggers",
+        "github": "https://github.com/cbaggers/",
+        "youtube": "https://www.youtube.com/channel/UCMV8p6Lb-bd6UZtTc_QD4zA"
+      }
+    },
+    {
+      "name": "BarRaider",
+      "topics": [
+        "C#",
+        "Stream Deck plugins development",
+        "Game Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/barraider"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/realBarRaider",
+        "projects": "https://barraider.com",
+        "github": "https://github.com/barraider"
+      }
+    },
+    {
+      "name": "Beachcasts",
+      "topics": [
+        "Web Development with PHP",
+        "Python",
+        "and adjecent technologies. Also",
+        "AWS and Nexmo/Vonage content."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/beachcasts"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/Beachcasts",
+        "youtube": "https://youtube.com/c/beachcasts",
+        "github": "https://github.com/Beachcasts/",
+        "website": "https://beachcasts.com"
+      }
+    },
+    {
+      "name": "Ben Greenier",
+      "topics": [
+        "Game development with C#/Unity3D",
+        "web and service development with JavaScript/Node.js"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/ben_greenier"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/bengreenier",
+        "github": "https://github.com/bengreenier",
+        "website": "http://bengreenier.com"
+      }
+    },
+    {
+      "name": "Benjamin Lannon",
+      "topics": [
+        "Javascript",
+        "GitHub Actions",
+        "Gatsby",
+        "React"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/lannonbr"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/lannonbr",
+        "github": "https://github.com/lannonbr",
+        "website": "https://lannonbr.com/"
+      }
+    },
+    {
+      "name": "BG Web Agency",
+      "topics": [
+        "NextJS",
+        "Remix",
+        "React",
+        "Angular",
+        "JavaScript",
+        "SASS",
+        "HTML",
+        "CSS",
+        "WordPress"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/@bgwebagency"
+        },
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/bgwebagency"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/kirankdash",
+        "github": "https://github.com/bgwebagency",
+        "website": "https://bgwebagency.in",
+        "discord": "https://discord.gg/62VR3MMCVm",
+        "youtube": "https://www.youtube.com/@bgwebagency",
+        "stackoverflow": "https://stackoverflow.com/users/5010106/kiran-dash",
+        "tiktok": "https://www.tiktok.com/@bgwebagency",
+        "instagram": "https://www.instagram.com/bgwebagency/",
+        "linkedin": "https://www.linkedin.com/in/kiran-dash/"
+      }
+    },
+    {
+      "name": "Binary Solo",
+      "topics": [
+        "Game Development",
+        "C++"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/binarysologames"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/binarysologames",
+        "facebook": "https://facebook.com/binarysologames",
+        "website": "http://www.binarysolo.com/"
+      }
+    },
+    {
+      "name": "Bobby Johnson",
+      "topics": [
+        "Node.js/Javascript",
+        "C#/dotnetcore",
+        "React",
+        "Docker",
+        "OSX",
+        "VSCode",
+        "Identity & Security",
+        "Full Stack Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/iamnotmyself"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/NotMyself",
+        "github": "https://github.com/NotMyself",
+        "website": "https://iamnotmyself.com/"
+      }
+    },
+    {
+      "name": "Brad Garropy",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "React",
+        "Gatsby",
+        "Next",
+        "Serverless",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "https://youtube.com/bradgarropy"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "ama": "https://bradgarropy.com/ama",
+        "twitter": "https://twitter.com/bradgarropy",
+        "github": "https://github.com/bradgarropy",
+        "website": "https://bradgarropy.com",
+        "instagram": "https://instagram.com/bradgarropy"
+      }
+    },
+    {
+      "name": "Brandon Satrom",
+      "topics": [
+        "IoT",
+        "C++",
+        "Node.js",
+        "JavaScript",
+        "Web Development",
+        "VueJS",
+        "Mobile Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/brandonsatrom"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/brandonsatrom",
+        "github": "https://github.com/bsatrom",
+        "youtube": "https://www.youtube.com/channel/UCAS6I-NFh25eBhwMX2KCxqQ",
+        "instagram": "https://www.instagram.com/bsatrom/"
+      }
+    },
+    {
+      "name": "Brent Schooley (HeccBrent)",
+      "topics": [
+        "Javascript",
+        "Python",
+        "C#",
+        "Swift",
+        "Twilio",
+        "TwilioQuest",
+        "Video Content Creation",
+        "Mobile Development",
+        "Web Development",
+        "Streaming Tech"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/chefbrent"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter:brent schooley": "https://twitter.com/brentschooley"
+      }
+    },
+    {
+      "name": "Brent Ozar",
+      "topics": [
+        "SQL Server",
+        "SQL Server optimisation and performance",
+        "Database concepts and best practices"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/BrentOzar"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://youtube.com/user/BrentOzar"
+        },
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/BrentOzar"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/BrentOzarULTD",
+        "github": "https://github.com/brentozar"
+      }
+    },
+    {
+      "name": "Brian Clark (Clarkio)",
+      "topics": [
+        "Node.js",
+        "JavaScript",
+        "IoT",
+        "Web Development",
+        "Swift"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/clarkio"
+        },
+        {
+          "platform": "Mixer",
+          "url": "https://mixer.com/clarkio"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/_clarkio",
+        "github": "https://github.com/clarkio",
+        "youtube": "https://www.youtube.com/channel/UCID02LhTNYYhWbok3zyggOw",
+        "instagram": "https://www.instagram.com/_clarkio/",
+        "website": "https://www.clarkio.com/"
+      }
+    },
+    {
+      "name": "Brian Douglas (bdougie)",
+      "topics": [
+        "Open Source",
+        "Node.js",
+        "Jamstack",
+        "React",
+        "Design Systems."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/bdougieyo"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/ilikerobot"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/bdougieyo",
+        "github": "https://github.com/bdougie",
+        "youtube": "https://www.youtube.com/ilikerobot",
+        "instagram": "https://www.instagram.com/bdougieyo/",
+        "website": "https://www.bdougie.live/"
+      }
+    },
+    {
+      "name": "Brian Lagunas",
+      "topics": [
+        "Design Patterns and practices",
+        "Prism",
+        "WPF",
+        "UWP",
+        "Xamarin Forms",
+        "Blazor",
+        "Flutter",
+        "Angular",
+        "React",
+        "Vue",
+        "geeky things."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/brianlagunas"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/brianlagunas",
+        "github": "https://github.com/brianlagunas",
+        "youtube": "https://youtube.com/brianlagunas"
+      }
+    },
+    {
+      "name": "Brian McKenna",
+      "topics": [
+        "Haskell",
+        "Functional Programming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/puffnfresh"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/puffnfresh",
+        "github": "https://github.com/puffnfresh",
+        "website": "https://brianmckenna.org"
+      }
+    },
+    {
+      "name": "britocoding",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/britocoding"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/edusantosbrito",
+        "github": "https://github.com/EduSantosBrito"
+      }
+    },
+    {
+      "name": "Brookzerker",
+      "topics": [
+        "Rust"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/brookzerker"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/brooks_patton",
+        "github": "https://github.com/BrooksPatton"
+      }
+    },
+    {
+      "name": "Btor",
+      "topics": [
+        "French streamer who streams PHP (Symfony 2/3/4)",
+        "Javascript (React",
+        "ReactNative)",
+        "Java",
+        "Python etc."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/bt0r"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/biiitor",
+        "github": "https://github.com/bt0r",
+        "website": "http://btor.fr/"
+      }
+    },
+    {
+      "name": "Caidan Williams",
+      "topics": [
+        "Java",
+        "Python",
+        "Game Development",
+        "Game Networking",
+        "LibGDX",
+        "Digital Art"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/moderatemelon"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "youtube": "https://www.youtube.com/channel/UC3_483wgxDsJIJTz8nZI-uA",
+        "discord": "https://discord.gg/CNVSePd"
+      }
+    },
+    {
+      "name": "Cailir",
+      "topics": [
+        "NodeJS",
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Game Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/cailir"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/cailir"
+      }
+    },
+    {
+      "name": "Calvin Allen / Coding with Calvin",
+      "topics": [
+        "Microsoft Azure",
+        "C#",
+        ".NET",
+        ".NET Core",
+        "DevOps",
+        "OSS Development"
+      ],
+      "streaming_platforms": [],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/CalvinAllen",
+        "twitter": "https://www.twitter.com/_CalvinAllen",
+        "linkedin": "https://www.linkedin.com/in/calvin-allen/",
+        "website": "https://www.codingwithcalvin.net/"
+      }
+    },
+    {
+      "name": "CaptainKraft",
+      "topics": [
+        "C",
+        "C++",
+        "Rust"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/captainkraft"
+        }
+      ],
+      "languages": [],
+      "links": {}
+    },
+    {
+      "name": "Casey Muratori",
+      "topics": [
+        "C",
+        "C++",
+        "Game Development",
+        "Algorithms"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/handmade_hero"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "youtube": "https://www.youtube.com/c/MollyRocket",
+        "twitter": "https://twitter.com/cmuratori",
+        "website": "https://handmadehero.org/"
+      }
+    },
+    {
+      "name": "Catalin Miron",
+      "topics": [
+        "React",
+        "React Native",
+        "GraphQL",
+        "Javascript",
+        "Typescript",
+        "Mobile Development",
+        "Web Development",
+        "Animations"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/batmancodes"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/c/catalinmirondev"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/mironcatalin",
+        "github": "https://github.com/catalinmiron",
+        "website": "https://batman.codes"
+      }
+    },
+    {
+      "name": "ChaelCodes",
+      "topics": [
+        "React",
+        "Ruby on Rails",
+        "Coding Games"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/chaelcodes"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/ChaelCodes",
+        "github": "https://github.com/ChaelCodes",
+        "youtube": "https://www.youtube.com/channel/UCTO-84Lb1C18XmQ2AWMN3Kg"
+      }
+    },
+    {
+      "name": "Chiroptical",
+      "topics": [
+        "Haskell",
+        "Elm"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/chiroptical"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/BarryMooreII",
+        "youtube": "https://www.youtube.com/channel/UCndlCtPeYygdGZ9UUKdehbw"
+      }
+    },
+    {
+      "name": "Chris Dieringer (cdaringe)",
+      "topics": [
+        "OCaml",
+        "Typescript",
+        "React",
+        "Node",
+        "Rust"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/cdaringe"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/cdaringe",
+        "website": "https://cdaringe.com",
+        "youtube": "https://www.youtube.com/cdaringe"
+      }
+    },
+    {
+      "name": "Chris Griffing (cmgriffing)",
+      "topics": [
+        "Full-stack web development and sometimes CLI tools. Open source projects",
+        "and some SaaS startup projects."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/cmgriffing"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/@cmgriffing"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/cmgriffing",
+        "github": "https://github.com/cmgriffing",
+        "website": "https://chrisgriffing.com"
+      }
+    },
+    {
+      "name": "Chrissy Lemaire",
+      "topics": [
+        "PowerShell",
+        "SQL"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/potatoqualitee"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/cl",
+        "github": "https://github.com/potatoqualitee"
+      }
+    },
+    {
+      "name": "Clayton Hunt",
+      "topics": [
+        "Podcast",
+        "Blazor",
+        "Test-Driven Development",
+        "Clean Code",
+        "Open Source projects"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/6figuredev"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/ClaytonHunt_104",
+        "github": "https://github.com/ClaytonHunt",
+        "website": "https://6figuredev.com/"
+      }
+    },
+    {
+      "name": "Codebase Alpha (Essenbee)",
+      "topics": [
+        "C#",
+        ".Net Core",
+        "ASP.Net Core"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/codebasealpha"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/codebasealpha",
+        "github": "https://github.com/essenbee",
+        "youtube": "https://www.youtube.com/channel/UCFFtfkaWjMb9UMDpPVnC1Sg"
+      }
+    },
+    {
+      "name": "Codephobia",
+      "topics": [
+        "Angular",
+        "Typescript",
+        "Javascript",
+        "Go/Golang",
+        "Node.js",
+        "Terraform",
+        "Devops",
+        "Docker",
+        "AWS",
+        "Lambda",
+        "Web Development",
+        "NativeScript"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/codephobia"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/codephobia",
+        "github": "https://github.com/codephobia",
+        "website": "https://codephobia.com/"
+      }
+    },
+    {
+      "name": "CodeRushed (Mark Miller)",
+      "topics": [
+        "C#",
+        ".Net Core",
+        "ASP.Net Core",
+        "TypeScript",
+        "JavaScript",
+        "D&D Game development",
+        "CodeRush dog-fooding"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/coderushed"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/millermark",
+        "github": "https://github.com/millermark",
+        "coderush feature of the week (youtube)": "https://www.youtube.com/playlist?list=PL8h4jt35t1wgawacCN9wmxq1EN36CNUGk"
+      }
+    },
+    {
+      "name": "Código Falado",
+      "topics": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Vue",
+        "Tailwind",
+        "Javascript",
+        "Typescript",
+        "Node.js",
+        "Vue.js",
+        "PHP",
+        "Laravel",
+        "Web Development",
+        "Portuguese"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/codigofalado"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/channel/UCtwkSRuugeCF1Bh8kxE55qQ"
+        },
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/codigofalado/videos/"
+        }
+      ],
+      "languages": [
+        "Portuguese"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/codigofalado",
+        "github": "https://github.com/codigofalado"
+      }
+    },
+    {
+      "name": "Coding Garden with CJ",
+      "topics": [
+        "JavaScript",
+        "Vue.js",
+        "Node.js",
+        "React",
+        "Codewars problem solving"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/channel/UCLNgu_OupwoeESgtab33CCw"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/coding_garden",
+        "github": "https://github.com/w3cj",
+        "website": "https://w3cj.sh/"
+      }
+    },
+    {
+      "name": "Collin Henderson",
+      "topics": [
+        "JavaScript",
+        "PHP",
+        "Laravel",
+        "Vue.js"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/syropian"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/syropian",
+        "github": "https://github.com/syropian",
+        "website": "https://syropia.net/"
+      }
+    },
+    {
+      "name": "Corey Weathers",
+      "topics": [
+        "C#",
+        ".NET Core",
+        "ASP.NET Core",
+        "Azure",
+        "Twilio",
+        "Hackerrank",
+        "Codewars",
+        "TwilioQuest"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/cldubya"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/coreylweathers",
+        "github": "https://github.com/clw895"
+      }
+    },
+    {
+      "name": "Cory knox",
+      "topics": [
+        "PowerShell",
+        "C#",
+        "TypeScript",
+        "VSCode extension development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/corbob"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/coryknox",
+        "github": "https://github.com/corbob",
+        "website": "https://knoxy.ca"
+      }
+    },
+    {
+      "name": "C0d3Spaghetti (Ayush Chauhan)",
+      "topics": [
+        "JavaScript",
+        "Next.JS",
+        "React.js",
+        "Node.js",
+        "Azure",
+        "Serverless"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/C0d3Spaghetti"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/heyayushh",
+        "github": "https://github.com/heyayushh",
+        "website": "https://heyayush.live"
+      }
+    },
+    {
+      "name": "Daniel Jenkins",
+      "topics": [
+        "JavasSript",
+        "PHP",
+        "C#",
+        "Unity",
+        "Game Development",
+        "Web Development; Often takes part in Ludum Dare"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/honestdangames"
+        }
+      ],
+      "languages": [
+        "English",
+        "Welsh"
+      ],
+      "links": {
+        "twitter": "https://www.twitter.com/honestdangames",
+        "itch.io": "https://honestdan.itch.io/",
+        "discord": "https://discord.gg/t2ESzmr",
+        "youtube": "https://www.youtube.com/channel/UCx1TRVOz6HbgwVgXxiK7WKQ"
+      }
+    },
+    {
+      "name": "Daniel Reis",
+      "topics": [
+        "Laravel",
+        "Lumen",
+        "PHP",
+        "Backend",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/danielhe4rt"
+        }
+      ],
+      "languages": [
+        "Portuguese",
+        "English"
+      ],
+      "links": {
+        "twitter": "https://www.twitter.com/danielhe4rt",
+        "discord": "https://discord.gg/NUbMSb4"
+      }
+    },
+    {
+      "name": "Daniel Shiffman",
+      "topics": [
+        "JavaScript",
+        "Processing",
+        "P5.js",
+        "WebGL",
+        "Machine Learning",
+        "Algorithms"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/user/shiffman"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/shiffman",
+        "github": "https://github.com/shiffman",
+        "website": "http://shiffman.net/"
+      }
+    },
+    {
+      "name": "Daniel Stenberg",
+      "topics": [
+        "C",
+        "Network Tools",
+        "Network Security\n- Primarily focuses on cURL",
+        "WolfSSH",
+        "WolfSSL",
+        "etc."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/curlhacker"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "youtube": "https://www.youtube.com/channel/UCD5eL38hFtSLiVFP9cCUJEA",
+        "twitter": "https://twitter.com/bagder",
+        "github": "https://github.com/bagder",
+        "website": "https://daniel.haxx.se/"
+      }
+    },
+    {
+      "name": "Darko Meszaros",
+      "topics": [
+        "AWS",
+        "Cloud",
+        "Developer Tools",
+        "Architecture",
+        "Python",
+        "Vim",
+        "Linux"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/ruptwelve"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/darkosubotica",
+        "github": "https://github.com/darko-mesaros",
+        "website": "https://www.rup12.net/"
+      }
+    },
+    {
+      "name": "David Pedersen",
+      "topics": [
+        "Rust",
+        "Ruby",
+        "Vim"
+      ],
+      "streaming_platforms": [],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/davidpdrsn",
+        "twitter": "https://twitter.com/davidpdrsn",
+        "youtube": "https://www.youtube.com/channel/UCDmSWx6SK0zCU2NqPJ0VmDQ"
+      }
+    },
+    {
+      "name": "David Poindexter (roberttables)",
+      "topics": [
+        "Node.js",
+        "JavaScript",
+        "React",
+        "Docker",
+        "AWS",
+        "Terraform",
+        "DevOps",
+        "Developer Tooling"
+      ],
+      "streaming_platforms": [],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/mtheoryx",
+        "docker hub": "https://hub.docker.com/u/mtheoryx",
+        "npm": "https://npmjs.com/~drpoindexter",
+        "twitter": "https://twitter.com/drpoindexter",
+        "website": "https://drp3.me",
+        "npx card": "https://github.com/mtheoryx/npx-drpoindexter"
+      }
+    },
+    {
+      "name": "DevChatter",
+      "topics": [
+        "C#",
+        ".NET",
+        ".NET Core",
+        "ASP.NET",
+        "ASP.NET Core",
+        "Pair Programming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/devchatter"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/DevChatter_",
+        "github": "https://github.com/DevChatter",
+        "youtube": "https://www.youtube.com/channel/UCA8TsqMrOdFBv66iIuU6efA"
+      }
+    },
+    {
+      "name": "Developers Garage",
+      "topics": [
+        "C#",
+        "JavaScript",
+        "TypeScript",
+        ".NET Core",
+        "ASP.NET Core",
+        "OSS",
+        "Xamarin"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/developersgarage"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/ryano9791",
+        "github": "https://github.com/devsgarage",
+        "youtube": "https://www.youtube.com/channel/UCp7TjW2p43aNzkMEBYJ8inw",
+        "website": "https://onyxprime.github.io"
+      }
+    },
+    {
+      "name": "Dillon Pentz (DillonEA)",
+      "topics": [
+        "OBS Development using C++. Also streams Python and JavaScript"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/dillonea"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/VodBox_IO",
+        "github": "https://github.com/VodBox",
+        "discord": "https://discord.gg/YMAaerQ"
+      }
+    },
+    {
+      "name": "DJ Adams",
+      "topics": [
+        "SAP development - including integration and extension topics on SAP Business Technology Platform"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "https://youtube.com/djadams-qmacro"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/qmacro",
+        "github": "https://github.com/qmacro",
+        "youtube": "https://youtube.com/djadams-qmacro",
+        "homepage & main blog": "https://qmacro.org"
+      }
+    },
+    {
+      "name": "Dmitry Figol",
+      "topics": [
+        "Network programmability",
+        "Network automation",
+        "Python",
+        "NetDevOps",
+        "DevOps"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/dmfigol"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/dmfigol",
+        "github": "https://github.com/dmfigol",
+        "linkedin": "https://linkedin.com/in/dmfigol",
+        "website": "https://dmfigol.me",
+        "youtube": "https://www.youtube.com/dmfigol"
+      }
+    },
+    {
+      "name": "DrunkDevs",
+      "topics": [
+        "Game Development",
+        "Game Maker: Studio",
+        "Aseprite"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/drunkdevs"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/drunkdevs",
+        "game jolt": "https://gamejolt.com/@Ink/games"
+      }
+    },
+    {
+      "name": "DwayneWritesCode",
+      "topics": [
+        "Open source development",
+        "JavaScript",
+        "TypeScript",
+        "WordPress"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/dwaynewritescode"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/AbolitionOf",
+        "website": "https://ilikekillnerds.com",
+        "github": "https://github.com/Vheissu"
+      }
+    },
+    {
+      "name": "Dylan Beattie",
+      "topics": [
+        "C#",
+        ".NET",
+        "JavaScript",
+        "Rockstar",
+        "Sonic Pi",
+        "music",
+        "SQL"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/dylanbeattie"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "facebook": "https://facebook.com/dylanbeattie",
+        "twitter": "https://twitter.com/dylanbeattie",
+        "website": "https://dylanbeattie.net/",
+        "youtube": "https://youtube.com/dylanbeattie/"
+      }
+    },
+    {
+      "name": "Eddie Jaoude",
+      "topics": [
+        "Open Source",
+        "JavaScript",
+        "Angular",
+        "AWS",
+        "Serverless",
+        "TypeScript",
+        "GitHub",
+        "Cucumber"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "http://youtube.com/eddiejaoude"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/eddiejaoude",
+        "github": "https://github.com/eddiejaoude",
+        "discord": "https://discordapp.com/invite/jVwPDFd",
+        "youtube": "http://youtube.com/eddiejaoude",
+        "instagram": "https://www.instagram.com/eddiejaoude/"
+      }
+    },
+    {
+      "name": "Ekaterina Sychenko",
+      "topics": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Redux",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/duckate"
+        }
+      ],
+      "languages": [
+        "English/Russian (primary)"
+      ],
+      "links": {
+        "github": "https://github.com/visiongirles",
+        "youtube": "https://www.youtube.com/user/duckate/videos"
+      }
+    },
+    {
+      "name": "Emanuele Bartolesi",
+      "topics": [
+        "C#",
+        ".NET Core",
+        "ASP.NET",
+        "OSS",
+        "GitHub",
+        "Pair Programming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/kasuken"
+        }
+      ],
+      "languages": [
+        "English/Italian"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/kasuken",
+        "github": "https://github.com/kasuken",
+        "website": "http://dev.to/kasuken",
+        "youtube": "https://www.youtube.com/user/emanuelebartolesi/videos"
+      }
+    },
+    {
+      "name": "Eralp Karaduman",
+      "topics": [
+        "Mobile App Development: iOS",
+        "Swift",
+        "Flutter",
+        "Dart",
+        "React Native",
+        "TypeScript\n- Web Development: React",
+        "JavaScript\n- Game Development: C#",
+        "Unity3D",
+        "Pixel Art",
+        "Aseprite"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/eralpkaraduman"
+        }
+      ],
+      "languages": [
+        "English / Turkish"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/erikstmartin",
+        "github": "https://github.com/erikstmartin",
+        "website": "https://erik.dev/"
+      }
+    },
+    {
+      "name": "Eser Ozvataf",
+      "topics": [
+        "JavaScript",
+        "C#",
+        ".NET Core",
+        "React",
+        "OSS",
+        "GitHub",
+        "Serverless",
+        "node.js",
+        "TypeScript",
+        "Functional Programming",
+        "DevOps"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/laroux"
+        }
+      ],
+      "languages": [
+        "Turkish"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/eserozvataf",
+        "github": "https://github.com/eserozvataf",
+        "website": "https://eser.ozvataf.com",
+        "youtube": "https://www.youtube.com/c/EserOzvataf"
+      }
+    },
+    {
+      "name": "Exxjob",
+      "topics": [
+        "Kotlin",
+        "Solidity",
+        "Crystal",
+        "Rust",
+        "Flutter",
+        "Vlang"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/exxjob"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/exxjob",
+        "github": "https://github.com/exxjob"
+      }
+    },
+    {
+      "name": "Feross Aboukhadijeh",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "Frameworks",
+        "Developer Tooling",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/ferossity"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/feross",
+        "github": "https://github.com/feross",
+        "website": "https://feross.org/",
+        "patreon": "https://www.patreon.com/feross"
+      }
+    },
+    {
+      "name": "Ferris",
+      "topics": [
+        "Emulator Development",
+        "Demoscene Tools",
+        "Hardware Hacking",
+        "Rust",
+        "C",
+        "C++"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/ferrisstreamsstuff"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/ferristweetsnow",
+        "github": "https://github.com/yupferris",
+        "website": "http://iamferris.com/",
+        "youtube": "https://www.youtube.com/channel/UC4mpLlHn0FOekNg05yCnkzQ",
+        "pouet": "http://www.pouet.net/user.php?who=16820",
+        "patreon": "https://www.patreon.com/ferrisstreamsstuff"
+      }
+    },
+    {
+      "name": "Fletcher (IAmFletcher)",
+      "topics": [
+        "JavaScript",
+        "Node",
+        "Go"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/iamfletcher_"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/IAmFletcher_",
+        "github": "https://github.com/IAmFletcher",
+        "discord": "https://discord.gg/5A3NKHJ"
+      }
+    },
+    {
+      "name": "Frank Boucher",
+      "topics": [
+        "Microsoft Azure",
+        "C#",
+        ".NET Core",
+        "DevOps",
+        "OSS Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/fboucheros"
+        }
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/fboucheros",
+        "github": "https://github.com/fboucher",
+        "website": "http://frankysnotes.com/",
+        "youtube": "https://www.youtube.com/fboucheros",
+        "blog - fr": "http://www.cloudenfrancais.com/",
+        "instagram": "https://www.instagram.com/frankysnotes/",
+        "patreon": "https://www.patreon.com/fboucheros"
+      }
+    },
+    {
+      "name": "Franziska Hinkelmann",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "Interview Training",
+        "Pair Programming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/fhinkel"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/fhinkel",
+        "youtube": "https://www.youtube.com/channel/UCRVQQJtsbCBF0tL7j0fEGpg"
+      }
+    },
+    {
+      "name": "Freya Holmér",
+      "topics": [
+        "Game Development",
+        "Unity",
+        "C#",
+        "Shaders",
+        "Developer Tooling",
+        "LGBT+ discussion"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/acegikmo"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "website": "http://acegikmo.com/",
+        "youtube": "https://www.youtube.com/channel/UC7M-Wz4zK8oikt6ATcoTwBA",
+        "twitter": "https://twitter.com/FreyaHolmer",
+        "discord": "https://discord.gg/v5VWuga",
+        "instagram": "https://www.instagram.com/freya_holmer/",
+        "patreon": "https://www.patreon.com/acegikmo"
+      }
+    },
+    {
+      "name": "Gary Ewan Park",
+      "topics": [
+        "C#",
+        ".NET",
+        ".NET Core",
+        "Cake",
+        "Chocolatey",
+        "DevOps"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/gep13"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/gep13",
+        "github": "https://github.com/gep13",
+        "blog": "https://gep13.co.uk",
+        "youtube": "https://www.youtube.com/channel/UCO72yJoksHHEDfFJyxTDnqQ"
+      }
+    },
+    {
+      "name": "Gary Hockin",
+      "topics": [
+        "PHP",
+        "Twilio",
+        "TwilioQuest"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/spabby"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/geeh",
+        "github": "https://github.com/geeh",
+        "blog": "https://blog.hock.in/"
+      }
+    },
+    {
+      "name": "Gary Kramlich",
+      "topics": [
+        "Pidgin Development",
+        "Convey Development",
+        "Open Source Development",
+        "C",
+        "Golang",
+        "Python",
+        "JavaScript",
+        "Docker",
+        "Containers"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/rw_grim"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/rw_grim",
+        "github": "https://github.com/grimmy",
+        "website": "https://www.reaperworld.com",
+        "blog": "https://garykramlich.blogspot.com/",
+        "youtube": "https://www.youtube.com/c/garykramlich",
+        "discord": "https://discord.gg/gqWBRDW",
+        "patreon": "https://www.patreon.com/rw_grim",
+        "pidgin": "https://www.pidgin.im"
+      }
+    },
+    {
+      "name": "Gavin Barron",
+      "topics": [
+        "Web Development",
+        "C#",
+        "TypeScript",
+        "Azure",
+        "DevOps"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/gavinbarron"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/gavinbarron",
+        "github": "https://github.com/gavinbarron",
+        "website": "https://gavinb.net"
+      }
+    },
+    {
+      "name": "Geoffrey Huntley",
+      "topics": [
+        "Haskell",
+        "Reactive Extensions",
+        "NixOS",
+        "OSS Development",
+        "C#",
+        ".NET",
+        "Xamarin",
+        "DevOps"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/geoffreyhuntley"
+        },
+        {
+          "platform": "Twitter",
+          "url": "https://twitter.com/geoffreyhuntley"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/c/geoffreyhuntley"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "website": "https://www.ghuntley.com",
+        "github": "https://github.com/ghuntley",
+        "patreon": "https://www.patreon.com/ghuntley"
+      }
+    },
+    {
+      "name": "Giovanny Gongora",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "Rust",
+        "C++\n- Performance\n- OS Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/gioyik"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/gioyik",
+        "github": "https://github.com/gioyik",
+        "website": "https://gioyik.com"
+      }
+    },
+    {
+      "name": "Go_Maestro_Go",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "ReactJS",
+        "React Native",
+        "External APIs",
+        "GraphQL",
+        "Web Assembly",
+        "Oracle JavaScript Extension Toolkit (OJET)",
+        "Native Apps",
+        "Docker",
+        "Kubernetes",
+        "Cloud Infrastructure",
+        "OCI",
+        "GCP",
+        "AWS",
+        "Azure",
+        "Heroku",
+        "PostgresQL",
+        "Open-Source",
+        "Full-Stack",
+        "DevOps",
+        "Machine Learning",
+        "Relational Database Design",
+        "Google Sheets Automations",
+        "Raspberry Pi",
+        "IoT",
+        "Integrations",
+        "BoseAR",
+        "Elgato Stream Deck",
+        "Trello",
+        "Scrum Management"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/go_maestro_go"
+        },
+        {
+          "platform": "Twitter",
+          "url": "https://twitter.com/gomaestrogo"
+        },
+        {
+          "platform": "Facebook",
+          "url": "https://facebook.com/gomaestrogo"
+        },
+        {
+          "platform": "Instagram",
+          "url": "https://instagram.com/go_maestro_go"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://youtube.com/channel/UC5kP9luOLJE9jiuKi9VQ9Yg"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "website": "http://www.gomaestrogo.com",
+        "github": "https://github.com/gueroso",
+        "personal website": "http://www.christiang.xyz",
+        "meditation blog": "http://www.christianmeditates.com",
+        "patreon": "https://www.patreon.com/gomaestrogo",
+        "streamlabs": "https://streamlabs.com/go_maestro_go"
+      }
+    },
+    {
+      "name": "Guy Royse",
+      "topics": [
+        "Redis",
+        "JavaScript",
+        "Software Development",
+        "Test Driven Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/guyroyse"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/guyroyse",
+        "github": "https://github.com/guyroyse"
+      }
+    },
+    {
+      "name": "Gwen Frey",
+      "topics": [
+        "Game Development",
+        "Unreal Blueprint",
+        "Animation"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/diregoldfish"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/diregoldfish"
+      }
+    },
+    {
+      "name": "Gynvael Coldwind",
+      "topics": [
+        "Software development - Python",
+        "C",
+        "C++",
+        "ASM\n- Reverse engineering\n- Hacking\n- Security"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube EN",
+          "url": "https://www.youtube.com/channel/UCCkVMojdBWS-JtH7TliWkVg"
+        },
+        {
+          "platform": "Youtube PL",
+          "url": "https://www.youtube.com/user/GynvaelColdwind"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/gynvael",
+        "github": "https://github.com/gynvael",
+        "website": "http://gynvael.coldwind.pl/",
+        "facebook": "https://www.facebook.com/GynvaelPL/"
+      }
+    },
+    {
+      "name": "HardlyDifficult",
+      "topics": [
+        "Game Development (Unity3D",
+        "C#)",
+        "C# Programming",
+        "Cryptocurrency"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/hardlydifficult"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "http://twitter.com/HardlyDifficult",
+        "github": "https://github.com/hardlydifficult",
+        "website": "http://hardlydifficult.com/",
+        "youtube": "http://youtube.com/HardlyDifficult"
+      }
+    },
+    {
+      "name": "Holden Karau",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/holdenkarau"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/holdenkarau",
+        "github": "https://github.com/holdenk",
+        "youtube": "https://www.youtube.com/channel/UCSrCrNswosZaD7-IufFp2AA"
+      }
+    },
+    {
+      "name": "HowToCodeWell (Peter Fisher)",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/howtocodewell"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "github": "https://github.com/howToCodeWell",
+        "twitter": "https://twitter.com/HowToCodeWell",
+        "website": "https://howtocodewell.net",
+        "podcast": "http://howtocodewell.fm",
+        "youtube": "https://www.youtube.com/howtocodewell",
+        "facebook": "https://www.facebook.com/howtocodewell",
+        "instagram": "http://instagram.com/howtocodewell"
+      }
+    },
+    {
+      "name": "Huntabyte",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/@Huntabyte"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "github": "https://github.com/huntabyte",
+        "twitter": "https://twitter.com/huntabyte",
+        "website": "https://huntabyte.com/",
+        "discord": "discord.gg/4ywz6JhPF2"
+      }
+    },
+    {
+      "name": "Ian Lovett",
+      "topics": [
+        "JavaScript UI - Angular",
+        "React",
+        "React Native",
+        "Redux\n- JavaScript API - Node.js",
+        "Express\n- Elastic Search\n- CryptoCurrency Web Apps\n- Gaming - Overwatch",
+        "Fortnite",
+        "CS:GO"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/ilovett"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://www.twitter.com/_ilovett",
+        "github": "https://github.com/ilovett"
+      }
+    },
+    {
+      "name": "iDevelopThings",
+      "topics": [
+        "PHP",
+        "JavaScript",
+        "Node.js",
+        "Full stack development",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/idevelopthings"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://youtube.com/idevelopthings"
+        }
+      ],
+      "languages": [],
+      "links": {}
+    },
+    {
+      "name": "incompetent_ian",
+      "topics": [
+        "Python",
+        "JavaScript",
+        "React",
+        "FastAPI",
+        "Full Stack Development",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/incompetent_ian"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/ianrufus",
+        "github": "https://github.com/ianrufus",
+        "youtube": "https://www.youtube.com/channel/UCmRJyLjnQ035ng6XP295zXg"
+      }
+    },
+    {
+      "name": "Jack Mott",
+      "topics": [
+        "Teaching programming basics",
+        "data structures",
+        "algorithms",
+        "fun gamedev projects",
+        "Golang",
+        "SDL2",
+        "OpenGL"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/jackmott42"
+        },
+        {
+          "platform": "Website",
+          "url": "https://gameswithgo.org/"
+        }
+      ],
+      "languages": [],
+      "links": {}
+    },
+    {
+      "name": "Jason Lengstorf",
+      "topics": [
+        "GatsbyJS (React) development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/jlengstorf"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/jlengstorf",
+        "github": "https://github.com/jlengstorf",
+        "website": "https://lengstorf.com",
+        "youtube": "https://www.youtube.com/channel/UCnty0z0pNRDgnuoirYXnC5A"
+      }
+    },
+    {
+      "name": "Jeff Fritz",
+      "topics": [
+        "C#",
+        ".NET",
+        "ASP.NET",
+        "OSS and Pair Programming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/csharpfritz"
+        },
+        {
+          "platform": "Mixer",
+          "url": "https://mixer.com/csharpfritz"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/csharpfritz",
+        "github": "https://github.com/csharpfritz",
+        "website": "http://jeffreyfritz.com/",
+        "youtube": "https://www.youtube.com/channel/UCfvJirlbRTN-bU9sMWMb_ZQ"
+      }
+    },
+    {
+      "name": "Jeff Lindsay",
+      "topics": [
+        "Open Source",
+        "Game Development",
+        "C#",
+        "Golang",
+        "Docker",
+        "Unity3D",
+        "JavaScript",
+        "Developer Tooling"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/progrium"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/progrium",
+        "github": "https://github.com/progrium"
+      }
+    },
+    {
+      "name": "Jeff Panici",
+      "topics": [
+        "C",
+        "C++",
+        "Assembly",
+        "C#",
+        "Rust",
+        "JavaScript",
+        "Basecode",
+        "Programming Language Development",
+        "Compiler Development",
+        "Web Development",
+        "Game Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/nybblesio"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "github": "https://github.com/nybblesio"
+      }
+    },
+    {
+      "name": "Jen Tong",
+      "topics": [
+        "Python",
+        "JavaScript",
+        "NodeBots",
+        "Astronomy"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/MimmingCodes"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/MimmingCodes",
+        "github": "https://github.com/mimming",
+        "youtube": "https://www.youtube.com/c/mimming",
+        "website": "https://mimming.com/"
+      }
+    },
+    {
+      "name": "Jesse Skinner",
+      "topics": [
+        "Full stack web development",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "React",
+        "Node.js",
+        "PHP",
+        "Lua"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/jesseskinner"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "youtube": "https://www.youtube.com/channel/UC6Ak0hMzttpQYAxzTe8kx7A",
+        "twitter": "https://twitter.com/jesseskinner",
+        "github": "https://github.com/jesseskinner",
+        "website": "https://codingwithjesse.com"
+      }
+    },
+    {
+      "name": "Jesse Weigel",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube (FreeCodeCamp)",
+          "url": "https://www.youtube.com/playlist?list=PLWKjhJtqVAbknyJ7hSrf1WKh_Xnv9RL1r"
+        },
+        {
+          "platform": "YouTube (Personal)",
+          "url": "https://www.youtube.com/channel/UCUGkNhK8IEUj8A0vbyJ1Bzw"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/JesseRWeigel",
+        "instagram": "https://www.instagram.com/jesse.weigel/",
+        "github (freecodecamp)": "https://github.com/fus-marcom/franciscan-react"
+      }
+    },
+    {
+      "name": "Jessica Mak",
+      "topics": [
+        "C++",
+        "OpenGL",
+        "Game Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/jessicamak"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/mango_lychee",
+        "discord": "https://discord.gg/AxR74yp",
+        "donations": "https://streamlabs.com/jessicamak"
+      }
+    },
+    {
+      "name": "Jochen Lillich",
+      "topics": [
+        "DevOps/SRE - Chef",
+        "Docker",
+        "Kubernetes\n- Ruby programming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Owncast (selfhosted)",
+          "url": "https://watch.geewiz.dev"
+        },
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/channel/UCyYSXGM9OpT4VvoIcYQIYhA/live"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "mastodon": "https://geekdom.social/@geewiz",
+        "github": "https://github.com/geewiz",
+        "website": "https://www.geewiz.dev"
+      }
+    },
+    {
+      "name": "Joe Bew",
+      "topics": [
+        "Test-Driven Development",
+        "Clean Code",
+        "Refactoring",
+        "Open Source projects"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/joebew42"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/joebew42",
+        "github": "https://github.com/joebew42",
+        "website": "https://joebew42.github.io/twitch/"
+      }
+    },
+    {
+      "name": "John Callaway",
+      "topics": [
+        "Podcast",
+        "Test-Driven Development",
+        "Clean Code",
+        "Open Source projects"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/6figuredev"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/matsubonsai",
+        "github": "https://github.com/ovation22",
+        "website": "https://6figuredev.com/"
+      }
+    },
+    {
+      "name": "Jon Ash",
+      "topics": [
+        "Podcast",
+        "Kubernetes",
+        "Blazor",
+        "Test-Driven Development",
+        "Clean Code",
+        "Open Source projects"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/6figuredev"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/ashjonm",
+        "github": "https://github.com/ashjonm",
+        "website": "https://6figuredev.com/"
+      }
+    },
+    {
+      "name": "Jon Gjengset",
+      "topics": [
+        "Rust"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/jonfrg"
+        },
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/channel/UC_iD0xppBwwsrM9DegC5cQQ"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/jonhoo",
+        "twitter": "https://twitter.com/jonhoo",
+        "website": "https://thesquareplanet.com"
+      }
+    },
+    {
+      "name": "Jonathan Blow",
+      "topics": [
+        "Game Development",
+        "Language Developement",
+        "Jai",
+        "C++",
+        "OpenGL"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/channel/UCCuoqzrsHlwv1YyPKLuMDUQ"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/Jonathan_Blow"
+      }
+    },
+    {
+      "name": "Jordan Lewis",
+      "topics": [
+        "Databases",
+        "Database Programming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/large__data__bank"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "youtube": "https://www.youtube.com/largedatabank",
+        "twitter": "https://twitter.com/largedatabank",
+        "discord": "https://discord.com/invite/CzgHhgfzwS",
+        "website": "https://largedatabank.com/",
+        "github": "https://github.com/jordanlewis",
+        "instagram": "https://instagram.com/jordanthelewis/",
+        "linkedin": "https://www.linkedin.com/in/jordanthelewis/",
+        "email": "largedatabank@gmail.com"
+      }
+    },
+    {
+      "name": "Jorge Cano",
+      "topics": [
+        "Angular",
+        "Javascript",
+        "Programming",
+        "Web development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/jorgeucano"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "youtube": "https://www.youtube.com/channel/UCdp9sM22GW5uIOaU9eZ7n6w",
+        "twitter": "https://twitter.com/jorgeucano",
+        "medium": "https://medium.com/@jorgeucano"
+      }
+    },
+    {
+      "name": "Joseph Guadagno",
+      "topics": [
+        "C#",
+        ".NET",
+        "ASP.NET",
+        "OSS",
+        "Azure",
+        "Ionic",
+        "and React"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/jguadagno"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "youtube": "https://jjg.me/youtube",
+        "twitter": "https://twitter.com/jguadagno",
+        "website": "https://www.josephguadagno.net",
+        "github": "https://www.github.com/jguadagno"
+      }
+    },
+    {
+      "name": "Josh Hawkins",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "C++",
+        "Elixir",
+        "Python",
+        "OSS Projects",
+        "Gaming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/hawkinjs"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/hawkinjs",
+        "github": "https://github.com/hawkins",
+        "website": "https://hawkins.is"
+      }
+    },
+    {
+      "name": "Josh Medeski",
+      "topics": [
+        "Web developer teaching how to better use the terminal",
+        "neovim",
+        "tmux",
+        "macOS",
+        "and more"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/joshmedeski"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/joshmedeski",
+        "website": "https://joshmedeski.com",
+        "youtube": "https://www.youtube.com/@JoshMedeski"
+      }
+    },
+    {
+      "name": "Josh Kupka",
+      "topics": [
+        "JavaScript",
+        "Building a custom streaming service"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/joshkupka"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/joshkupka",
+        "github": "https://github.com/JoshKupka",
+        "facebook": "https://facebook.com/JoshKupkaTTV",
+        "discord": "https://discord.gg/ZqmVHsr"
+      }
+    },
+    {
+      "name": "Josh Justice",
+      "topics": [
+        "JavaScript",
+        "Rails",
+        "Ember",
+        "React Native"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/codingitwrong"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/codingitwrong",
+        "github": "https://github.com/codingitwrong",
+        "website": "https://codingitwrong.com"
+      }
+    },
+    {
+      "name": "Josh Wulf",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/channel/UCYT0zZ9ZJnyt8cvqO7e2p-w"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/sitapati",
+        "github": "https://github.com/jwulf",
+        "website": "https://www.magikcraft.io"
+      }
+    },
+    {
+      "name": "Julian Duque",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "Frameworks\n- Developer Tooling\n- Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/julianduque/"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/julian_duque/",
+        "github": "https://github.com/julianduque/"
+      }
+    },
+    {
+      "name": "KalleHallden",
+      "topics": [
+        "Python",
+        "Flutter",
+        "Dart",
+        "Java"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/kallehallden"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/kallehallden"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/KalleHallden",
+        "instagram": "https://instagram.com/kallehallden"
+      }
+    },
+    {
+      "name": "KensoDev",
+      "topics": [
+        "Advanced Devops - Python",
+        "Terraform",
+        "React"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/kensodev"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/channel/UCuFT6CtDnOGvcn9WdAvBusA"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/KensoDev",
+        "github": "https://github.com/KensoDev"
+      }
+    },
+    {
+      "name": "Kent C. Dodds",
+      "topics": [
+        "JavaScript",
+        "React",
+        "Web Development",
+        "Open Source",
+        "Node.js"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/kentcdodds"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/kentcdodds",
+        "github": "https://github.com/kentcdodds",
+        "website": "https://kentcdodds.com",
+        "newsletter": "http://kcd.im/news",
+        "blog": "https://blog.kentcdodds.com",
+        "youtube": "https://www.youtube.com/c/kentcdodds-vids"
+      }
+    },
+    {
+      "name": "Keraf",
+      "topics": [
+        "JavaScript",
+        "C#",
+        "Node.js",
+        ".NET Core",
+        "React",
+        "Web Development",
+        "Browser Extension Dev"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/iamkeraf"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/iamkeraf",
+        "github": "https://github.com/keraf",
+        "website": "https://ker.af/"
+      }
+    },
+    {
+      "name": "Kevin Griffin",
+      "topics": [
+        "C#",
+        ".NET",
+        "ASP.NET",
+        "3D Printing",
+        "Conference Planning",
+        "and more!"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/1kevgriff"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/1kevgriff",
+        "github": "https://github.com/1kevgriff",
+        "website": "https://kevgriffin.com/"
+      }
+    },
+    {
+      "name": "KeyFramers",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/keyframers"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter(@keyframers)": "https://twitter.com/keyframers",
+        "twitter(@davidkpiano)": "https://twitter.com/davidkpiano",
+        "twitter(@shshaw)": "https://twitter.com/shshaw",
+        "patreon": "https://www.patreon.com/keyframers"
+      }
+    },
+    {
+      "name": "Kris Nova",
+      "topics": [
+        "Go",
+        "Rust",
+        "Backend",
+        "Linux",
+        "Distributed Systems",
+        "Kubernetes",
+        "Containers."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/krisnova"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "mastodon": "https://hachyderm.io/@nova",
+        "github": "https://github.com/krisnova",
+        "website": "https://nivenly.com/",
+        "discord": "https://discord.com/invite/yqpEM494RP",
+        "youtube": "https://www.youtube.com/@KrisNovaLive"
+      }
+    },
+    {
+      "name": "Krzysztof 'Chris' Cieslak",
+      "topics": [
+        "F#",
+        ".Net",
+        "Functional Programming",
+        "WebDevelopment"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/k_cieslak"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/k_cieslak",
+        "github": "https://github.com/Krzysztof-Cieslak",
+        "website": "http://kcieslak.io/",
+        "website - ionide": "https://ionide.io/",
+        "opencollective": "https://opencollective.com/ionide"
+      }
+    },
+    {
+      "name": "Kyle Shevlin",
+      "topics": [
+        "React",
+        "JavaScript",
+        "Functional Programming",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/kyleshevlin"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/kyleshevlin",
+        "github": "https://github.com/kyleshevlin",
+        "website": "https://kyleshevlin.com/"
+      }
+    },
+    {
+      "name": "Laur Spilca",
+      "topics": [
+        "Java",
+        "Spring"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/@laurspilca"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/laurspilca",
+        "github": "https://github.com/lspil",
+        "linkedin": "https://www.linkedin.com/in/lauren%C5%A3iu-spilc%C4%83-01a931107/"
+      }
+    },
+    {
+      "name": "Layla Porter",
+      "topics": [
+        "C#",
+        "Javascript",
+        ".NET Core",
+        "ASP.NET Core",
+        "Azure",
+        "Twilio"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/laylacodesit"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/laylacodesit",
+        "github": "https://github.com/laylacodesit"
+      }
+    },
+    {
+      "name": "Lazar Nikolov",
+      "topics": [
+        "JavaScript",
+        "TypeScript",
+        "Blitz JS",
+        "Next JS",
+        "Chakra UI"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/nikolovlazar"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/nikolovlazar",
+        "website": "https://www.nikolovlazar.com/"
+      }
+    },
+    {
+      "name": "Leomendesm",
+      "topics": [
+        "Javascript",
+        "Web Development",
+        "React",
+        "Elixir"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/leomendesm"
+        }
+      ],
+      "languages": [
+        "Portuguese",
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/_leomendesm",
+        "github": "https://github.com/leomendesm",
+        "website": "https://leomendesm.github.com/"
+      }
+    },
+    {
+      "name": "Liz Phillips (Illuminated Space)",
+      "topics": [
+        "JavaScript",
+        "Gatsby",
+        "React",
+        "Web Development",
+        "Data Structures",
+        "Playing Video Games"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/illuminatedspace"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/lizcodes",
+        "github": "https://github.com/illuminatedspace",
+        "patreon": "https://www.patreon.com/illuminatedspace"
+      }
+    },
+    {
+      "name": "Lizzie Siegle",
+      "topics": [
+        "JavaScript",
+        "Swift",
+        "Web Development",
+        "Node.js",
+        "cool libraries and projects"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Instagram Live",
+          "url": "https://instagram.com/twilio"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/lizziepika",
+        "github": "https://github.com/elizabethsiegle",
+        "website": "https://elizabethsiegle.github.io"
+      }
+    },
+    {
+      "name": "Lucas Montano",
+      "topics": [
+        "Android",
+        "Node.js",
+        "Twitch extensions",
+        "Typescript",
+        "Open Source",
+        "Flutter",
+        "React."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/lucas_montano"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/lucasmontano",
+        "twitter": "https://twitter.com/lucas_montano",
+        "youtube": "https://www.youtube.com/channel/UCyHOBY6IDZF9zOKJPou2Rgg"
+      }
+    },
+    {
+      "name": "Luke Gorrie",
+      "topics": [
+        "C",
+        "Lua",
+        "RaptorJIT",
+        "R",
+        "Nix",
+        "Network drivers"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/channel/UC-ATWoBhU7ae5w7s5Rc0sSA/"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/lukego",
+        "github": "https://github.com/lukego",
+        "website": "http://www.lukego.com/"
+      }
+    },
+    {
+      "name": "Marek Rogalski",
+      "topics": [
+        "C++",
+        "Python",
+        "Maintaing Open Source Projects",
+        "JavaScript",
+        "programming in general",
+        "Desktop Development",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/maf_pl"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/@MarekRogalski"
+        },
+        {
+          "platform": "Algora",
+          "url": "https://tv.algora.io/maf"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "github": "https://github.com/mafik",
+        "twitter": "https://twitter.com/mafikpl"
+      }
+    },
+    {
+      "name": "Mark Kraus",
+      "topics": [
+        "PowerShell",
+        "C#",
+        "Azure Functions",
+        "CI/CD Pipelines",
+        "OSS"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/markekraus"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/user/markekraus"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/markekraus",
+        "github": "https://github.com/markekraus",
+        "linkedin": "https://www.linkedin.com/in/markekraus/",
+        "blog": "http://get-powershellblog.blogspot.com/"
+      }
+    },
+    {
+      "name": "Mark Mandel",
+      "topics": [
+        "Game Development",
+        "Kubernetes",
+        "Golang",
+        "mostly working on [Agones](https://agones.dev)"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/markmandel/"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/user/marksmandel"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/neurotic",
+        "github": "https://github.com/markmandel",
+        "linkedin": "https://www.linkedin.com/in/marksmandel/",
+        "blog": "https://www.compoundtheory.com"
+      }
+    },
+    {
+      "name": "Mark Rendle",
+      "topics": [
+        "C#",
+        "Blazor",
+        "MAUI",
+        ".NET Previews",
+        "lessons for beginners"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/markrendle/"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/markrendle"
+      }
+    },
+    {
+      "name": "Marko Pavlovic",
+      "topics": [
+        "Web Development. Python",
+        "C++",
+        "C#",
+        "Unity",
+        "Game Development",
+        "Android Development",
+        "OSS - Open Source Software"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/marko8137"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/channel/UCTHyi8Fgd_Dim7uirpPHybA"
+        }
+      ],
+      "languages": [
+        "English",
+        "Ocassionaly spoken Serbian"
+      ],
+      "links": {
+        "website": "https://shiva.codes",
+        "twitter": "https://twitter.com/Mark0x1",
+        "github": "https://github.com/MarkoShiva"
+      }
+    },
+    {
+      "name": "Masood Sadri",
+      "topics": [
+        "Web Development",
+        "JavaScript",
+        "Node.js",
+        "React"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/user/masoodsadri"
+        }
+      ],
+      "languages": [
+        "Persian"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/MasoodSadri",
+        "youtube": "https://www.youtube.com/user/masoodsadri",
+        "website": "http://frontcast.ir/"
+      }
+    },
+    {
+      "name": "Matt Cowley",
+      "topics": [
+        "Maintaing Open Source Projects",
+        "Node.js",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Vue",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/mattipv4"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/MattIPv4",
+        "github": "https://github.com/MattIPv4",
+        "website": "https://mattcowley.co.uk/"
+      }
+    },
+    {
+      "name": "Matt Groves",
+      "topics": [
+        "Databases",
+        "Couchbase",
+        "SQL/NoSQL/SQL++",
+        ".NET",
+        "C#",
+        "ASP.NET",
+        "soldering kits",
+        "VR",
+        "podcasting"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/matthewdgroves"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/mgroves",
+        "github": "https://github.com/mgroves",
+        "blog/podcast": "https://crosscuttingconcerns.com",
+        "youtube": "http://bit.ly/grovestube"
+      }
+    },
+    {
+      "name": "Matt Layman",
+      "topics": [
+        "Building Software as a Service (SaaS) with Python and Django"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/mblayman"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "website": "https://www.mattlayman.com",
+        "twitter": "https://twitter.com/mblayman",
+        "github": "https://github.com/mblayman",
+        "youtube playlist": "https://www.youtube.com/watch?v=fNEZ_1dmVyE&list=PLFcKEo4b_n1wQA6lKtSqCq1dTMq1c2Lmw"
+      }
+    },
+    {
+      "name": "Matt Podwysocki",
+      "topics": [
+        "JavaScript",
+        "Reactive Extensions",
+        "Node.js",
+        "C#",
+        ".NET Core",
+        "React-Native",
+        "React",
+        "Functional Programming",
+        "Open Source Stuff"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/bluerthanbluefalcon"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/user/matthewpodwysocki"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/mattpodwysocki",
+        "github": "https://github.com/mattpodwysocki",
+        "youtube channel": "https://www.youtube.com/user/matthewpodwysocki"
+      }
+    },
+    {
+      "name": "Matthew Brandt (mattytwoshoes)",
+      "topics": [
+        "JavaScript",
+        "Databases",
+        "SQL",
+        "Data Analytics edutainment (education & entertainment)"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/matty_twoshoes"
+        }
+      ],
+      "languages": [
+        "English",
+        "German (occasionally)",
+        "French (occasionally)"
+      ],
+      "links": {
+        "website": "https://mattytwo.shoes",
+        "patreon": "https://www.patreon.com/mattytwoshoes",
+        "linkedin": "https://linkedin.com/in/mattytwoshoes",
+        "polywork": "https://www.polywork.com/mattytwoshoes",
+        "youtube": "https://www.youtube.com/c/mattytwoshoes",
+        "github": "https://github.com/matthewbrandt"
+      }
+    },
+    {
+      "name": "Mattias Petter Johansson",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "Programming in general"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube",
+          "url": "https://youtube.com/funfunfunction"
+        },
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/funfunfunction"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/mpjme",
+        "github": "https://github.com/mpj",
+        "githubgist": "https://gist.github.com/mpj",
+        "website": "https://about.me/mpj"
+      }
+    },
+    {
+      "name": "MechJack",
+      "topics": [
+        "Java",
+        "JavaScript",
+        "React",
+        "Framework development",
+        "Programming in general"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/mechjack"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "discord": "https://discord.gg/vVX66kw",
+        "github": "https://github.com/mechjacktv",
+        "thingiverse": "https://www.thingiverse.com/MechJack/about",
+        "twitter": "https://twitter.com/mechjacktv",
+        "youtube": "https://www.youtube.com/channel/UCYi1VMWVuFTySaJ3tOqOb_w"
+      }
+    },
+    {
+      "name": "Micah Elizabeth Scott (scanlime)",
+      "topics": [
+        "Reverse Engineering",
+        "Rust",
+        "C++",
+        "Hardware"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/user/micahjd"
+        },
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/scanlime"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/scanlime",
+        "github": "https://github.com/scanlime",
+        "website": "http://scanlime.org",
+        "patreon": "https://www.patreon.com/scanlime"
+      }
+    },
+    {
+      "name": "Michael Jolley (BaldBeardedBuilder)",
+      "topics": [
+        "C#",
+        "JavaScript",
+        ".Net Core",
+        "IoT"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/baldbeardedbuilder"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/channel/UCn2FoDbv_veJB_UbrF93_jw"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/michaeljolley",
+        "github": "https://github.com/michaeljolley",
+        "website": "https://michaeljolley.com"
+      }
+    },
+    {
+      "name": "Mike Conley",
+      "topics": [
+        "Firefox Development",
+        "JavaScript",
+        "C++",
+        "CSS",
+        "Rust"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/mikeconley_dot_ca"
+        },
+        {
+          "platform": "Facebook",
+          "url": "https://www.facebook.com/TheJoyOfCoding1/"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/channel/UCTDXvmarLFnox4AO0w2NuiQ"
+        },
+        {
+          "platform": "Air Mozilla",
+          "url": "https://air.mozilla.org/channels/livehacking/"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "http://twitter.com/mike_conley",
+        "github": "http://github.com/mikeconley/",
+        "youtube": "https://www.youtube.com/channel/UCTDXvmarLFnox4AO0w2NuiQ",
+        "website": "https://www.mikeconley.ca/blog"
+      }
+    },
+    {
+      "name": "MishManners",
+      "topics": [
+        "Hackathons",
+        "conference news",
+        "C#",
+        "Unity",
+        "Twilio Quest",
+        "JavaScript",
+        "GitHub",
+        "Python",
+        "Ruby",
+        "Machine Learning",
+        "AWS",
+        "DevOps"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/MishManners/"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/MishManners",
+        "linkedin": "https://www.linkedin.com/in/mishmanners/",
+        "instagram": "https://instagram.com/MishManners_",
+        "youtube": "https://www.youtube.com/c/MishManners",
+        "discord": "https://discordapp.com/invite/f4NFzFt",
+        "website": "http://mishmanners.com"
+      }
+    },
+    {
+      "name": "Nicholas Brochu",
+      "topics": [
+        "Python",
+        "Serpent.AI Framework Dev",
+        "Machine Learning",
+        "AI",
+        "Computer Vision"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/serpent_ai"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/Serpent_AI",
+        "github": "https://github.com/nbrochu",
+        "website": "http://serpent.ai"
+      }
+    },
+    {
+      "name": "mmatt",
+      "topics": [
+        "Python",
+        "Discord bots",
+        "Discord.py",
+        "general programming."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/mmattbtw"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/mmattbtw",
+        "project website": "http://doobbot.com"
+      }
+    },
+    {
+      "name": "Mohamed Elsherif",
+      "topics": [
+        "Software Engineering topics and discussions",
+        "podcast and some times video tutorials."
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "www.youtube.com/@bashmohandes"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/mmattbtw",
+        "website": "bashmohandes.com",
+        "podcast": "askdeveloper.com",
+        "facebook": "facebook.com/askdeveloper",
+        "twitter": "twitter.com/bashmohandes"
+      }
+    },
+    {
+      "name": "Nick Busey",
+      "topics": [
+        "PHP",
+        "NodeJS",
+        "Docker",
+        "Ansible",
+        "DevOps",
+        "React",
+        "MeteorJS and occasionally I'll brew a beer!"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/nickbusey"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/NickBusey",
+        "gitlab": "https://gitlab.com/NickBusey",
+        "website": "http://nickbusey.com",
+        "youtube": "https://www.youtube.com/channel/UCMdTn6st3HoGkvH95IhrjbQ",
+        "patreon": "https://www.patreon.com/NickBusey"
+      }
+    },
+    {
+      "name": "Nicolai Parlog",
+      "topics": [
+        "Java",
+        "occasionally JavaScript",
+        "Kotlin",
+        "or even weirder stuff"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/nipafx"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/nipafx",
+        "github": "https://github.com/CodeFX-org",
+        "youtube": "https://www.youtube.com/c/codefx",
+        "medium": "https://medium.com/codefx-weekly",
+        "website": "https://blog.codefx.org/"
+      }
+    },
+    {
+      "name": "Ninjabunny9000",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/bun9000"
+        }
+      ],
+      "languages": [
+        "English",
+        "Ninjago"
+      ],
+      "links": {
+        "github": "https://github.com/NinjaBunny9000",
+        "twitter": "https://twitter.com/ninjabunny9000",
+        "discord": "https://discord.gg/UEUFAUV"
+      }
+    },
+    {
+      "name": "nmarulo",
+      "topics": [
+        "JAVA",
+        "PHP",
+        "C#",
+        "JavaScript",
+        "Web development",
+        "MySQL",
+        "Bootstrap CSS"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/nmarulo"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/nmarulo",
+        "twitter": "https://twitter.com/nmarulo",
+        "website": "http://softn.red"
+      }
+    },
+    {
+      "name": "nullpointer128",
+      "topics": [
+        "Javascript",
+        "flutter",
+        "Dart",
+        "Spring",
+        "Vue.js",
+        "Web development",
+        "App development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/nullpointer128"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "discord": "http://discord.gg/XNqfcQW",
+        "twitter": "http://twitter.com/nullpointer256"
+      }
+    },
+    {
+      "name": "Patrick Prémartin",
+      "topics": [
+        "Delphi",
+        "PHP",
+        "JavaScript",
+        "Desktop Development",
+        "Web Development",
+        "Game Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/patrickpremartin"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "http://twitter.com/premartinpatric",
+        "linkedin": "https://www.linkedin.com/in/patrickpremartin/",
+        "github": "https://github.com/DeveloppeurPascal",
+        "youtube personal": "https://www.youtube.com/channel/UCddEKGInVAgpQceimudBHEg",
+        "youtube developpeur pascal": "https://www.youtube.com/channel/UCk_LmkBB90jdEdmfF77W6qQ",
+        "blog": "https://developpeur-pascal.fr",
+        "vod": "https://serialstreameur.fr"
+      }
+    },
+    {
+      "name": "Pavithra Kodmad",
+      "topics": [
+        "JavaScript",
+        "CSS",
+        "Open Source Stuff"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/pavithrakodmad"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "website": "http://pavithrakodmad.com",
+        "twitter": "https://twitter.com/PKodmad",
+        "github": "https://github.com/pksjce"
+      }
+    },
+    {
+      "name": "Pearly Owl",
+      "topics": [
+        "iOS",
+        "Swift",
+        "Sometimes Uni Assignments"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/pearly_owl"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/Pearly_Owl",
+        "github": "https://github.com/NadzeyaD"
+      }
+    },
+    {
+      "name": "Per Vognsen",
+      "topics": [
+        "Building system from scratch",
+        "C",
+        "Python",
+        "HDL",
+        "Ion"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/pervognsen"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/pervognsen",
+        "github": "https://github.com/pervognsen/bitwise",
+        "discord": "https://discord.gg/7TSA6ZF",
+        "youtube": "https://youtube.com/pervognsen",
+        "forum": "https://bitwise.handmade.network/forums"
+      }
+    },
+    {
+      "name": "Phil Nash",
+      "topics": [
+        "IoT",
+        "Web Development",
+        "Hardware Hacking",
+        "3D Printing",
+        "Node.js",
+        "JavaScript"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/phil_nash/"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/philnash",
+        "github": "https://github.com/philnash/",
+        "website": "https://philna.sh/",
+        "blog": "https://philna.sh/blog/",
+        "dev": "https://dev.to/philnash"
+      }
+    },
+    {
+      "name": "Pirate Software (Jason Thor Hall)",
+      "topics": [
+        "Game Maker Studio",
+        "Game Development",
+        "Development Advice"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/piratesoftware"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/PirateSoftware",
+        "website": "http://develop.games",
+        "faq": "http://gopiratesoftware.com/games/Heartbound/FAQ/",
+        "reddit": "https://www.reddit.com/r/Heartbound",
+        "merch": "https://piratesoftware.bigcartel.com/products",
+        "ko-fi": "https://ko-fi.com/piratesoftware",
+        "youtube": "https://www.youtube.com/@PirateSoftware"
+      }
+    },
+    {
+      "name": "PixelogicDev",
+      "topics": [
+        "iOS",
+        "Swift",
+        "JavaScript",
+        "Node.js",
+        "Angular",
+        "APIs",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/pixelogicdev"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/alec_dilanchian",
+        "github": "https://github.com/PixelogicDev"
+      }
+    },
+    {
+      "name": "Plaintextnerds",
+      "topics": [
+        "Python",
+        "C++",
+        "C#",
+        "Go",
+        "APIs",
+        "Web Development",
+        "NetCode",
+        "Networking",
+        "Startups",
+        "Open Source"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/plaintextnerds"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "mastodon": "https://hachyderm.io/@plaintextnerds",
+        "gitlab": "https://gitlab.com/plaintextnerds",
+        "blog": "https://blog.plaintextnerds.com",
+        "website": "https://www.geoip.network/"
+      }
+    },
+    {
+      "name": "Rachael Tatman",
+      "topics": [
+        "data science\n- journal club"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/rctatman"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/rctatman",
+        "github": "https://github.com/rctatman"
+      }
+    },
+    {
+      "name": "RadicalFishGames",
+      "topics": [
+        "Game Development (JavaScript",
+        "WebGL) (Game: CrossCode)"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/radicalfishgames"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/RadicalFishGame",
+        "website": "http://www.radicalfishgames.com/",
+        "youtube": "https://www.youtube.com/user/RadicalFishGames"
+      }
+    },
+    {
+      "name": "Ragnar Thor",
+      "topics": [
+        "JavaScript",
+        "React",
+        "Web Development",
+        "Open Source",
+        "Node.js"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/rthor"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/rthor",
+        "github": "https://github.com/rthor"
+      }
+    },
+    {
+      "name": "Randall Hunt",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch (AWS)",
+          "url": "https://www.twitch.tv/aws"
+        },
+        {
+          "platform": "Twitch (Personal)",
+          "url": "https://www.twitch.tv/RandallAtAmazon"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/jrhunt",
+        "github": "https://github.com/ranman",
+        "youtube": "https://www.youtube.com/channel/UC-yKovfbYEWyD_pXh9n7nHA"
+      }
+    },
+    {
+      "name": "Ricardo Tavares",
+      "topics": [],
+      "streaming_platforms": [
+        {
+          "platform": "Mixer",
+          "url": "https://mixer.com/Rjgtav"
+        },
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/rjgtav/"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/user/rjgtav"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/rjgtav",
+        "linkedin": "https://www.linkedin.com/in/rjgtav/"
+      }
+    },
+    {
+      "name": "Robin Pokorny",
+      "topics": [
+        "JavaScript",
+        "Functional Programming",
+        "Node.js"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/robinpokorny"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/robinpokorny",
+        "github": "https://github.com/robinpokorny",
+        "website": "https://robinpokorny.com/",
+        "youtube": "https://www.youtube.com/c/robinpokorny"
+      }
+    },
+    {
+      "name": "Robin Thomas",
+      "topics": [
+        "FOSS",
+        "JavaScript Frameworks",
+        "Linux",
+        "Arduino",
+        "Raspberry Pi"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/c/JumpStarts"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "linktree": "https://bit.ly/JS-links"
+      }
+    },
+    {
+      "name": "Rúben Gomes",
+      "topics": [
+        "Node.js",
+        "JavaScript",
+        "Vue",
+        "ES6/ES7",
+        "Full Stack Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/rgomex"
+        }
+      ],
+      "languages": [
+        "English, Portuguese"
+      ],
+      "links": {
+        "discord": "https://discord.gg/4qDQdXu",
+        "website": "https://rubengomes10.github.io",
+        "github": "https://github.com/rubengomex"
+      }
+    },
+    {
+      "name": "Russell Hay",
+      "topics": [
+        "Rust",
+        "Functional Programming",
+        "Hardware",
+        "Generative Art"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/stainlessio"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/pkstainless",
+        "github": "https://github.com/RussTheAerialist",
+        "website": "https://russellhay.com",
+        "rust blog": "https://stainless.io"
+      }
+    },
+    {
+      "name": "RyanWarnerCodes",
+      "topics": [
+        "Web design and development",
+        "JavaScript",
+        "Gatsby",
+        "React",
+        "Firebase",
+        "Node",
+        "CSS",
+        "UI/UX Design"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/RyanWarnerCodes"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/RyanWarnerCodes",
+        "youtube": "https://www.youtube.com/channel/UCBvvmLr-oLl2gnG8mdtY6aA",
+        "website": "https://rw.codes",
+        "dribbble": "https://dribbble.com/RyanWarnerCodes",
+        "figma": "https://figma.com/@RyanWarner",
+        "github": "https://github.com/RyanWarner"
+      }
+    },
+    {
+      "name": "Sallar Kaboli",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "Electron",
+        "React",
+        "OSS Projects",
+        "APIs"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/user/sallarkaboli"
+        }
+      ],
+      "languages": [
+        "English",
+        "Persian (Farsi)"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/sallar",
+        "github": "https://github.com/sallar",
+        "website": "https://sallar.me"
+      }
+    },
+    {
+      "name": "Sch3lpSC2",
+      "topics": [
+        "Kotlin",
+        "VueJS",
+        "CQRS",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/sch3lpsc2"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/TimSchraepen",
+        "github": "https://github.com/sch3lp"
+      }
+    },
+    {
+      "name": "Sean Larkin",
+      "topics": [
+        "Webpack",
+        "OSS",
+        "JavaScript",
+        "Gaming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/thelarkinn"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/TheLarkInn",
+        "github": "https://github.com/TheLarkInn"
+      }
+    },
+    {
+      "name": "Sébastien Rancoud",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "PHP",
+        "Unreal Engine",
+        "Unity",
+        "APIs",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/megadamage"
+        }
+      ],
+      "languages": [
+        "French",
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/rancoud",
+        "github": "https://github.com/rancoud"
+      }
+    },
+    {
+      "name": "Sebastian Krzyżanowski",
+      "topics": [
+        "JavaScript",
+        "React",
+        "Redux + redux-saga",
+        "Firebase",
+        "Node.js"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/vfujin"
+        }
+      ],
+      "languages": [
+        "English",
+        "Polish"
+      ],
+      "links": {
+        "github": "https://github.com/vFujin"
+      }
+    },
+    {
+      "name": "Sergio Cinos",
+      "topics": [
+        "Node.js",
+        "React",
+        "MobX",
+        "Docker",
+        "DevOps",
+        "Full Stack Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/scinos"
+        }
+      ],
+      "languages": [
+        "Spanish"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/scinos",
+        "github": "https://github.com/scinos/",
+        "website": "https://www.youtube.com/channel/UCWWgBvd400EdnUF791ZjSeg"
+      }
+    },
+    {
+      "name": "Silent_Coyote",
+      "topics": [
+        "C++",
+        "Game Development",
+        "Node.js",
+        "PHP",
+        "JavaScript",
+        "Angular",
+        "Docker",
+        "DevOps",
+        "Full Stack Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/silent_coyote"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/HelloKyYT",
+        "github": "https://github.com/RedactedProfile/",
+        "website": "https://redacteddevworks.ca"
+      }
+    },
+    {
+      "name": "Shinmera",
+      "topics": [
+        "Game Development",
+        "Common Lisp",
+        "Lisp projects demos"
+      ],
+      "streaming_platforms": [],
+      "languages": [],
+      "links": {
+        "github": "https://github.com/Shinmera/",
+        "website": "http://shinmera.com/"
+      }
+    },
+    {
+      "name": "Shirley Wu",
+      "topics": [
+        "Data Visualisation (DataViz)",
+        "JavaScript",
+        "React"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/sxywu"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/sxywu",
+        "medium": "https://medium.com/@sxywu",
+        "youtube": "https://www.youtube.com/user/sxywu",
+        "#shirleychats": "https://twitter.com/hashtag/ShirleyChats",
+        "website": "http://sxywu.com/"
+      }
+    },
+    {
+      "name": "Simeon Vincent",
+      "topics": [
+        "JavaScript",
+        "CSS",
+        "Web Development",
+        "Twitch extensions"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/dotproto"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/dotproto",
+        "github": "https://github.com/dotproto",
+        "website": "https://dotproto.com"
+      }
+    },
+    {
+      "name": "Sir Lynix Van Frietjes",
+      "topics": [
+        "C++",
+        "Lua",
+        "Game Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/sirlynixvanfrietjes"
+        }
+      ],
+      "languages": [
+        "French",
+        "English (only when asked)"
+      ],
+      "links": {
+        "discord": "https://discord.gg/zcWp9sC",
+        "github": "https://github.com/DrLynix",
+        "twitter": "https://twitter.com/SirLynix",
+        "website": "https://sirlynixvanfrietjes.be"
+      }
+    },
+    {
+      "name": "Siva",
+      "topics": [
+        "ML",
+        "IoT",
+        "Node.js",
+        "JavaScript",
+        "GraphQL"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/ksivamuthu"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/ksivamuthu",
+        "github": "https://github.com/ksivamuthu",
+        "youtube": "https://www.youtube.com/channel/UCTWEip7qMz2HP-0daYA8nvA"
+      }
+    },
+    {
+      "name": "SkillVid",
+      "topics": [
+        "Javascript",
+        "Adobe Illustrator"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/channel/UC9aYF7SavRo_A9psgpEmw0A"
+        }
+      ],
+      "languages": [
+        "Persian"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/skillvid",
+        "website": "https://skillvid.com/"
+      }
+    },
+    {
+      "name": "Sorskoot",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "WebVR/WebAR/WebXR",
+        "Progressive web apps",
+        "IoT",
+        "Microsoft Azure"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/sorskoot"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/sorskoot",
+        "github": "https://github.com/sorskoot",
+        "youtube": "https://www.youtube.com/c/sorskoot",
+        "website": "https://timmykokke.com/"
+      }
+    },
+    {
+      "name": "Stan Daniels-Roth",
+      "topics": [
+        "Web Development",
+        "JavaScript",
+        "CSS",
+        "PHP (Laravel)"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/mrstandu33"
+        }
+      ],
+      "languages": [
+        "French (Native)",
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/mrstandu33",
+        "github": "https://github.com/mrstandu33",
+        "instagram": "https://www.instagram.com/stan_danielsroth",
+        "website": "https://daniels-roth-stan.fr"
+      }
+    },
+    {
+      "name": "Suz Hinton",
+      "topics": [
+        "IoT",
+        "Web Development",
+        "Hardware Hacking",
+        "3D Printing",
+        "Node.js",
+        "JavaScript"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/noopkat"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/noopkat",
+        "github": "https://github.com/noopkat",
+        "website": "http://noopkat.com/",
+        "newsletter": "https://tinyletter.com/noopkat"
+      }
+    },
+    {
+      "name": "Swizec Teller",
+      "topics": [
+        "JavaScript",
+        "React",
+        "D3"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/swizec"
+        },
+        {
+          "platform": "Youtube",
+          "url": "https://www.youtube.com/user/TheSwizec"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/swizec",
+        "github": "https://github.com/Swizec",
+        "website": "https://swizec.com/"
+      }
+    },
+    {
+      "name": "Syanoks",
+      "topics": [
+        "Operating System Development",
+        "C",
+        "Assembly",
+        "Shell",
+        "Python"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/syanoks"
+        },
+        {
+          "platform": "Blog",
+          "url": "https://www.sceen.net/blog/"
+        }
+      ],
+      "languages": [],
+      "links": {}
+    },
+    {
+      "name": "Tae'lur Alexis",
+      "topics": [
+        "JavaScript"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/cyberbarbie"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/TaelurAlexis",
+        "github": "https://github.com/cyberbarbie",
+        "youtube": "https://www.youtube.com/taelur-alexis",
+        "dev.to": "https://dev.to/taeluralexis"
+      }
+    },
+    {
+      "name": "Talk2MeGooseman (Erik Guzman)",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "ReactJS",
+        "React Native",
+        "APIs",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/talk2megooseman"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/talk2megooseman",
+        "github": "https://github.com/talk2megooseman",
+        "discord": "https://discord.gg/j86Rmva"
+      }
+    },
+    {
+      "name": "Tanya Janca",
+      "topics": [
+        "Web Security",
+        "Azure",
+        "Cloud Security"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://aka.ms/DevSlopTwitch"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/shehackspurple",
+        "youtube": "https://aka.ms/DevSlopShow",
+        "website": "https://devslop.co/"
+      }
+    },
+    {
+      "name": "Ted M. Young",
+      "topics": [
+        "Java",
+        "Spring Boot",
+        "Spring MVC",
+        "Spring Data",
+        "Spring Cloud",
+        "TDD",
+        "JUnit",
+        "Web Development",
+        "Design Patterns",
+        "DDD",
+        "Hexagonal Architecture",
+        "IntelliJ IDEA"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/jitterted"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/jitterted",
+        "youtube": "https://JitterTed.TV",
+        "website": "https://ted.dev",
+        "patreon": "https://www.patreon.com/jitterted",
+        "github": "https://www.github.com/tedyoung"
+      }
+    },
+    {
+      "name": "teej_dev",
+      "topics": [
+        "Rust",
+        "Ruby",
+        "Neovim",
+        "Vim",
+        "Open Source",
+        "Memes"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/teej_dv/"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/teej_dv",
+        "youtube": "https://www.youtube.com/@teej_dv",
+        "github": "https://github.com/tjdevries"
+      }
+    },
+    {
+      "name": "tek256",
+      "topics": [
+        "Game Engine Development",
+        "C",
+        "Programming"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://twitch.tv/tek256"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/tek256",
+        "youtube": "https://youtube.com/tek256",
+        "website": "https://tek256.com",
+        "github": "https://www.github.com/tek256"
+      }
+    },
+    {
+      "name": "Theo",
+      "topics": [
+        "JavaScript",
+        "TypeScript",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/theo"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "youtube": "https://www.youtube.com/c/theobrowne1017",
+        "twitter": "https://twitter.com/t3dotgg",
+        "discord": "https://discord.com/invite/xHdCpcPHRE",
+        "website": "https://t3.gg/"
+      }
+    },
+    {
+      "name": "ThePrimeagen",
+      "topics": [
+        "Golang",
+        "JavaScript",
+        "ReactJS",
+        "Memes",
+        "Amazingness"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/ThePrimeagen"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/ThePrimeagen",
+        "github": "https://github.com/ThePrimeagen",
+        "insta": "https://instagram.com/ThePrimeagen"
+      }
+    },
+    {
+      "name": "Thomas Soerensen",
+      "topics": [
+        "Golang",
+        "PHP (Laravel)",
+        "JavaScript"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/thomasbs_"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/DOMAS_89",
+        "github": "https://github.com/ThomasBS",
+        "website": "https://www.thomasbs.com"
+      }
+    },
+    {
+      "name": "Thorsten Lorenz",
+      "topics": [
+        "Node.js",
+        "Module Development",
+        "Developer Tooling",
+        "Web Development",
+        "JavaScript"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/thlorenz"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/thlorenz",
+        "github": "https://github.com/thlorenz",
+        "website": "http://thlorenz.com/",
+        "patreon": "https://www.patreon.com/thlorenz"
+      }
+    },
+    {
+      "name": "Tierney Cyren",
+      "topics": [
+        "Node.js",
+        "Node.js Community Committee",
+        "JavaScript",
+        "Maintaining OSS Projects"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/bitandbang"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/bitandbang",
+        "github": "https://github.com/bnb",
+        "instagram": "https://instagram.com/bitandbang",
+        "website": "https://bnb.im/"
+      }
+    },
+    {
+      "name": "Tim Ermilov",
+      "topics": [
+        "OSS",
+        "building things with JavaScript",
+        "React"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/yamalight"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/c/TimErmilov"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/yamalight",
+        "github": "https://github.com/yamalight",
+        "medium": "https://medium.com/@yamalight"
+      }
+    },
+    {
+      "name": "Tim Yuen",
+      "topics": [
+        "Game development",
+        "Godot",
+        "Rust",
+        "Music Composition"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/team_youwin"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/fakefirefly",
+        "github": "https://github.com/you-win",
+        "website": "https://timothyyuen.io/"
+      }
+    },
+    {
+      "name": "Tracy and Matt",
+      "topics": [
+        "Node.js",
+        "Javascript",
+        "Python",
+        "Golang",
+        "Ruby",
+        "Twitch Extensions",
+        "Twitch Apps",
+        "Twitch Chat Bots",
+        "Game Mods",
+        "Machine Learning",
+        "Serverless",
+        "Open Source"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/tracy_and_matt/"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "website": "https://tracyandmatt.live/",
+        "discord": "https://discord.com/invite/JBg9t7RDha",
+        "youtube": "https://www.youtube.com/channel/UC3BuD4BpH05HFVP8u-1a6fQ",
+        "twitter": "https://twitter.com/tracy_and_matt",
+        "github": "https://github.com/tracy-and-matt",
+        "repl.it": "https://replit.com/@TracyAndMatt",
+        "reddit": "https://www.reddit.com/user/tracy_and_matt"
+      }
+    },
+    {
+      "name": "Trezy",
+      "topics": [
+        "JavaScript",
+        "Node.js",
+        "React.js",
+        "Next.js",
+        "Game Development",
+        "Web Development"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/TrezyCodes"
+        }
+      ],
+      "languages": [],
+      "links": {}
+    },
+    {
+      "name": "TrshPuppy",
+      "topics": [
+        "Security",
+        "JavaScript",
+        "Python",
+        "Go"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/trshpuppy"
+        }
+      ],
+      "languages": [],
+      "links": {}
+    },
+    {
+      "name": "Tsoding",
+      "topics": [
+        "Game Development",
+        "Functional Programming",
+        "Programming Language Design",
+        "Artificial Intelligence",
+        "C",
+        "C++",
+        "Haskell",
+        "Rust",
+        "Scala"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/tsoding"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/tsoding",
+        "youtube": "https://www.youtube.com/tsoding",
+        "github": "https://github.com/tsoding",
+        "patreon": "https://www.patreon.com/tsoding",
+        "website": "https://tsoding.github.io/"
+      }
+    },
+    {
+      "name": "TutorExilius",
+      "topics": [
+        "C++",
+        "Python",
+        "Java",
+        "JavaScript",
+        "PHP"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/TutorExilius"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/c/TutorExilius/live"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/tutorexilius",
+        "github": "https://github.com/tutorexilius",
+        "facebook": "https://facebook.com/tutorexilius",
+        "instagram": "https://www.instagram.com/tutorexilius",
+        "website": "https://www.cplusplus-aufgaben.de"
+      }
+    },
+    {
+      "name": "Tyler Leonhardt",
+      "topics": [
+        "PowerShell",
+        "C#",
+        "TypeScript",
+        "VSCode extension development",
+        "Maintaining OSS Projects"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/tylerleonhardt"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/TylerLeonhardt",
+        "github": "https://github.com/TylerLeonhardt",
+        "website": "https://TylerLeonhardt.com/"
+      }
+    },
+    {
+      "name": "Unspecified (Clark Sell)",
+      "topics": [
+        "Svelte",
+        "React Node.js",
+        "GraphQL",
+        "Tailwind",
+        "Javascript",
+        "Web Development",
+        "Live Code Reviews"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/unspecifiedsoftware"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/csell5",
+        "github": "https://github.com/hellounspecified"
+      }
+    },
+    {
+      "name": "Velopman",
+      "topics": [
+        "Game development",
+        "Godot"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/velopman"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/velopman",
+        "github": "https://github.com/velopman",
+        "youtube": "https://www.youtube.com/channel/UCxaLVTBMdTZBZsQYCK4MKEg"
+      }
+    },
+    {
+      "name": "Vogue and Code (April Speight)",
+      "topics": [
+        "Mixed Reality Toolkit",
+        "Mixed Reality",
+        "Virtual Reality",
+        "Augmented Reality",
+        "Basic programming concepts"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/vogueandcode"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/VogueandCode",
+        "github": "http://github.com/aprilspeight",
+        "website": "http://www.vogueandcode.com/"
+      }
+    },
+    {
+      "name": "whitep4nth3r",
+      "topics": [
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS/Sass",
+        "React",
+        "Angular",
+        "Svelte",
+        "Next.js",
+        "NodeJS"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/whitep4nth3r"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "github": "https://github.com/whitep4nth3r",
+        "twitter": "https://twitter.com/whitep4nth3r",
+        "website": "https://whitep4nth3r.com/"
+      }
+    },
+    {
+      "name": "WindybeardGames",
+      "topics": [
+        "ClickTeam Fusion",
+        "PhotoShop",
+        "Spine",
+        "Game Art"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/windybeardgames"
+        }
+      ],
+      "languages": [
+        "English",
+        "Wincy"
+      ],
+      "links": {
+        "discord": "https://discord.gg/FKumdQY",
+        "patreon": "https://www.patreon.com/Windybeardgames",
+        "twitter": "https://twitter.com/WindybeardGames",
+        "website": "http://windybeard.com/"
+      }
+    },
+    {
+      "name": "Shawn Wildermuth",
+      "topics": [
+        "Vue",
+        "TailwindCSS",
+        "Web Development",
+        "ASP.NET Core: Using Visual Studio/Code"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/shawnwildermuth"
+        }
+      ],
+      "languages": [
+        "English"
+      ],
+      "links": {
+        "twitter": "https://twitter.com/shawnwildermuth",
+        "website": "http://wildermuth.com/"
+      }
+    },
+    {
+      "name": "Yosh",
+      "topics": [
+        "OSS maintenance",
+        "Tooling Development",
+        "JavaScript",
+        "Node.js",
+        "Choo"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/yoshuawuyts"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/yoshuawuyts",
+        "github": "https://github.com/yoshuawuyts"
+      }
+    },
+    {
+      "name": "Zorchenhimer",
+      "topics": [
+        "6502 NES Assembly",
+        "Golang"
+      ],
+      "streaming_platforms": [
+        {
+          "platform": "Twitch",
+          "url": "https://www.twitch.tv/zorchenhimer"
+        }
+      ],
+      "languages": [],
+      "links": {
+        "twitter": "https://twitter.com/Zorchenhimer",
+        "github": "https://github.com/zorchenhimer",
+        "website": "https://zorchenhimer.com/",
+        "youtube": "https://www.youtube.com/c/Zorchenhimer"
+      }
+    }
+  ]
+}
