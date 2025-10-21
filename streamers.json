@@ -5,6 +5,7 @@
   "streamers": [
     {
       "name": "The 6 Figure Developer",
+      "aka": "",
       "topics": [
         "The 6 Figure Developer podcast is a podcast by [John Callway](#john-callaway)",
         "C# and Blazor",
@@ -14,11 +15,11 @@
       "languages": [],
       "links": {
         "twitch": "https://twitch.tv/6figuredev"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Arschles",
+      "aka": "",
       "topics": [
         "Go/Golang",
         "Python",
@@ -38,11 +39,11 @@
         "twitter": "https://twitter.com/arschles",
         "github": "https://github.com/arschles",
         "website": "https://arschles.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "AdamLearnsLive",
+      "aka": "",
       "topics": [
         "Node.js",
         "JavaScript",
@@ -62,11 +63,11 @@
         "twitter": "https://twitter.com/AdamLearnsLive",
         "youtube": "https://youtube.com/c/AdamLearns",
         "website": "https://adamlearns.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Adron Hall",
+      "aka": "",
       "topics": [
         "Go/Golang",
         "C#/dotnetcore",
@@ -94,11 +95,11 @@
         "twitter": "https://twitter.com/adron",
         "discord": "https://discord.gg/gASJah",
         "blog": "https://compositecode.blog/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Al Sweigart",
+      "aka": "",
       "topics": [
         "Python"
       ],
@@ -117,11 +118,11 @@
         "twitter": "https://twitter.com/AlSweigart",
         "github": "https://github.com/asweigart",
         "website": "http://alsweigart.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Albérico Dias Barreto Filho",
+      "aka": "",
       "topics": [
         "Twitch Extension Development",
         "Streams Tools Development",
@@ -140,11 +141,11 @@
         "twitter": "https://twitter.com/bekoslove",
         "github": "https://github.com/AlbericoD",
         "website": "https://albericod.github.io/project/#/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Alemayhu",
+      "aka": "",
       "topics": [
         "Web Development",
         "Imba",
@@ -161,11 +162,11 @@
         "twitter": "https://twitter.com/AAlemayhu",
         "github": "https://github.com/aalemayhu",
         "website": "https://alemayhu.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Alexander Simovic",
+      "aka": "",
       "topics": [
         "Serverless",
         "Node.js",
@@ -186,11 +187,11 @@
         "twitter": "https://twitter.com/simalexan",
         "github": "https://github.com/simalexan",
         "medium": "https://medium.com/@simalexan"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Amos - Fasterthanlime",
+      "aka": "",
       "topics": [
         "Rust",
         "Web Development"
@@ -207,11 +208,11 @@
         "github": "https://github.com/fasterthanlime",
         "patreon": "https://fasterthanli.me/donate",
         "website": "https://fasterthanli.me/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Andrew Courter",
+      "aka": "",
       "topics": [
         "Web development",
         "Vim",
@@ -230,11 +231,11 @@
         "twitter": "twitter.com/exosyphon",
         "github": "https://github.com/exosyphon",
         "website": "https://andrewcourter.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Andrew Kelley",
+      "aka": "",
       "topics": [
         "Zig programming language",
         "Compiler",
@@ -258,11 +259,11 @@
         "blog": "https://andrewkelley.me/",
         "patreon": "https://www.patreon.com/andrewrk",
         "website": "https://ziglang.org/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Andy Li",
+      "aka": "",
       "topics": [
         "Haxe",
         "Web Development",
@@ -280,11 +281,11 @@
         "github": "https://github.com/andyli",
         "blog": "https://blog.onthewings.net/",
         "giffon": "https://giffon.io/andyli"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Angie Jones",
+      "aka": "",
       "topics": [
         "Java",
         "Web Development",
@@ -302,11 +303,11 @@
         "github": "https://github.com/angiejones",
         "linkedin": "https://www.linkedin.com/in/angiejones",
         "website": "https://angiejones.tech"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Anthony Sottile",
+      "aka": "",
       "topics": [
         "Python",
         "linting",
@@ -325,11 +326,11 @@
         "twitter": "https://twitter.com/codewithanthony",
         "github": "https://github.com/asottile",
         "youtube": "https://www.youtube.com/anthonywritescode"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Antonio Maiorano",
+      "aka": "",
       "topics": [
         "Emulator Development",
         "C++"
@@ -346,11 +347,11 @@
         "github": "https://github.com/amaiorano",
         "youtube": "https://www.youtube.com/channel/UCvGInSOEQnf2ms4n4Q9dXdQ",
         "linkedin": "https://www.linkedin.com/in/amaiorano/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Anton Kuzmenko",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -365,11 +366,11 @@
         "buy anton kuzmenko a coffee": "https://www.buymeacoffee.com/antonlabs",
         "github": "https://www.github.com/antonlabs",
         "telegram": "https://t.me/anton_dev"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Ardalis - Steve Smith",
+      "aka": "",
       "topics": [
         "C#",
         "ASP.NET Core",
@@ -394,11 +395,11 @@
         "blog": "https://ardalis.com",
         "weekly dev tips podcast": "http://www.weeklydevtips.com/",
         "github": "https://github.com/ardalis"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Armin Ronacher",
+      "aka": "",
       "topics": [
         "Rust",
         "maybe Python"
@@ -413,11 +414,11 @@
       "links": {
         "twitter": "https://twitter.com/mitsuhiko",
         "github": "https://github.com/mitsuhiko"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "badcop",
+      "aka": "",
       "topics": [
         "Bash",
         "Game Development",
@@ -437,11 +438,11 @@
         "twitter": "https://twitter.com/badcop_",
         "github": "https://github.com/cgsdev0",
         "youtube": "https://www.youtube.com/@bashcop"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Baggers",
+      "aka": "",
       "topics": [
         "Graphics Programming (GPU",
         "OpenGL)",
@@ -461,11 +462,11 @@
         "twitter": "https://twitter.com/TheBaggers",
         "github": "https://github.com/cbaggers/",
         "youtube": "https://www.youtube.com/channel/UCMV8p6Lb-bd6UZtTc_QD4zA"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "BarRaider",
+      "aka": "",
       "topics": [
         "C#",
         "Stream Deck plugins development",
@@ -484,11 +485,11 @@
         "twitter": "https://twitter.com/realBarRaider",
         "projects": "https://barraider.com",
         "github": "https://github.com/barraider"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Beachcasts",
+      "aka": "",
       "topics": [
         "Web Development with PHP",
         "Python",
@@ -509,11 +510,11 @@
         "youtube": "https://youtube.com/c/beachcasts",
         "github": "https://github.com/Beachcasts/",
         "website": "https://beachcasts.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Ben Greenier",
+      "aka": "",
       "topics": [
         "Game development with C#/Unity3D",
         "web and service development with JavaScript/Node.js"
@@ -531,11 +532,11 @@
         "twitter": "https://twitter.com/bengreenier",
         "github": "https://github.com/bengreenier",
         "website": "http://bengreenier.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Benjamin Lannon",
+      "aka": "",
       "topics": [
         "Javascript",
         "GitHub Actions",
@@ -553,11 +554,11 @@
         "twitter": "https://twitter.com/lannonbr",
         "github": "https://github.com/lannonbr",
         "website": "https://lannonbr.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "BG Web Agency",
+      "aka": "",
       "topics": [
         "NextJS",
         "Remix",
@@ -590,11 +591,11 @@
         "tiktok": "https://www.tiktok.com/@bgwebagency",
         "instagram": "https://www.instagram.com/bgwebagency/",
         "linkedin": "https://www.linkedin.com/in/kiran-dash/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Binary Solo",
+      "aka": "",
       "topics": [
         "Game Development",
         "C++"
@@ -610,11 +611,11 @@
         "twitter": "https://twitter.com/binarysologames",
         "facebook": "https://facebook.com/binarysologames",
         "website": "http://www.binarysolo.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Bobby Johnson",
+      "aka": "",
       "topics": [
         "Node.js/Javascript",
         "C#/dotnetcore",
@@ -636,11 +637,11 @@
         "twitter": "https://twitter.com/NotMyself",
         "github": "https://github.com/NotMyself",
         "website": "https://iamnotmyself.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Brad Garropy",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -663,11 +664,11 @@
         "github": "https://github.com/bradgarropy",
         "website": "https://bradgarropy.com",
         "instagram": "https://instagram.com/bradgarropy"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Brandon Satrom",
+      "aka": "",
       "topics": [
         "IoT",
         "C++",
@@ -689,11 +690,11 @@
         "github": "https://github.com/bsatrom",
         "youtube": "https://www.youtube.com/channel/UCAS6I-NFh25eBhwMX2KCxqQ",
         "instagram": "https://www.instagram.com/bsatrom/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Brent Schooley",
+      "aka": "HeccBrent",
       "topics": [
         "Javascript",
         "Python",
@@ -715,11 +716,11 @@
       "languages": [],
       "links": {
         "twitter:brent schooley": "https://twitter.com/brentschooley"
-      },
-      "aka": "HeccBrent"
+      }
     },
     {
       "name": "Brent Ozar",
+      "aka": "",
       "topics": [
         "SQL Server",
         "SQL Server optimisation and performance",
@@ -743,11 +744,11 @@
       "links": {
         "twitter": "https://twitter.com/BrentOzarULTD",
         "github": "https://github.com/brentozar"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Brian Clark",
+      "aka": "Clarkio",
       "topics": [
         "Node.js",
         "JavaScript",
@@ -772,11 +773,11 @@
         "youtube": "https://www.youtube.com/channel/UCID02LhTNYYhWbok3zyggOw",
         "instagram": "https://www.instagram.com/_clarkio/",
         "website": "https://www.clarkio.com/"
-      },
-      "aka": "Clarkio"
+      }
     },
     {
       "name": "Brian Douglas",
+      "aka": "bdougie",
       "topics": [
         "Open Source",
         "Node.js",
@@ -801,11 +802,11 @@
         "youtube": "https://www.youtube.com/ilikerobot",
         "instagram": "https://www.instagram.com/bdougieyo/",
         "website": "https://www.bdougie.live/"
-      },
-      "aka": "bdougie"
+      }
     },
     {
       "name": "Brian Lagunas",
+      "aka": "",
       "topics": [
         "Design Patterns and practices",
         "Prism",
@@ -830,11 +831,11 @@
         "twitter": "https://twitter.com/brianlagunas",
         "github": "https://github.com/brianlagunas",
         "youtube": "https://youtube.com/brianlagunas"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Brian McKenna",
+      "aka": "",
       "topics": [
         "Haskell",
         "Functional Programming"
@@ -850,11 +851,11 @@
         "twitter": "https://twitter.com/puffnfresh",
         "github": "https://github.com/puffnfresh",
         "website": "https://brianmckenna.org"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "britocoding",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -866,11 +867,11 @@
       "links": {
         "twitter": "https://twitter.com/edusantosbrito",
         "github": "https://github.com/EduSantosBrito"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Brookzerker",
+      "aka": "",
       "topics": [
         "Rust"
       ],
@@ -884,11 +885,11 @@
       "links": {
         "twitter": "https://twitter.com/brooks_patton",
         "github": "https://github.com/BrooksPatton"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Btor",
+      "aka": "",
       "topics": [
         "French streamer who streams PHP (Symfony 2/3/4)",
         "Javascript (React",
@@ -907,11 +908,11 @@
         "twitter": "https://twitter.com/biiitor",
         "github": "https://github.com/bt0r",
         "website": "http://btor.fr/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Caidan Williams",
+      "aka": "",
       "topics": [
         "Java",
         "Python",
@@ -930,11 +931,11 @@
       "links": {
         "youtube": "https://www.youtube.com/channel/UC3_483wgxDsJIJTz8nZI-uA",
         "discord": "https://discord.gg/CNVSePd"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Cailir",
+      "aka": "",
       "topics": [
         "NodeJS",
         "HTML",
@@ -951,11 +952,11 @@
       "languages": [],
       "links": {
         "github": "https://github.com/cailir"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Calvin Allen / Coding with Calvin",
+      "aka": "",
       "topics": [
         "Microsoft Azure",
         "C#",
@@ -971,11 +972,11 @@
         "twitter": "https://www.twitter.com/_CalvinAllen",
         "linkedin": "https://www.linkedin.com/in/calvin-allen/",
         "website": "https://www.codingwithcalvin.net/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "CaptainKraft",
+      "aka": "",
       "topics": [
         "C",
         "C++",
@@ -988,11 +989,11 @@
         }
       ],
       "languages": [],
-      "links": {},
-      "aka": ""
+      "links": {}
     },
     {
       "name": "Casey Muratori",
+      "aka": "",
       "topics": [
         "C",
         "C++",
@@ -1010,11 +1011,11 @@
         "youtube": "https://www.youtube.com/c/MollyRocket",
         "twitter": "https://twitter.com/cmuratori",
         "website": "https://handmadehero.org/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Catalin Miron",
+      "aka": "",
       "topics": [
         "React",
         "React Native",
@@ -1040,11 +1041,11 @@
         "twitter": "https://twitter.com/mironcatalin",
         "github": "https://github.com/catalinmiron",
         "website": "https://batman.codes"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "ChaelCodes",
+      "aka": "",
       "topics": [
         "React",
         "Ruby on Rails",
@@ -1061,11 +1062,11 @@
         "twitter": "https://twitter.com/ChaelCodes",
         "github": "https://github.com/ChaelCodes",
         "youtube": "https://www.youtube.com/channel/UCTO-84Lb1C18XmQ2AWMN3Kg"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Chiroptical",
+      "aka": "",
       "topics": [
         "Haskell",
         "Elm"
@@ -1080,11 +1081,11 @@
       "links": {
         "twitter": "https://twitter.com/BarryMooreII",
         "youtube": "https://www.youtube.com/channel/UCndlCtPeYygdGZ9UUKdehbw"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Chris Dieringer",
+      "aka": "cdaringe",
       "topics": [
         "OCaml",
         "Typescript",
@@ -1103,11 +1104,11 @@
         "github": "https://github.com/cdaringe",
         "website": "https://cdaringe.com",
         "youtube": "https://www.youtube.com/cdaringe"
-      },
-      "aka": "cdaringe"
+      }
     },
     {
       "name": "Chris Griffing",
+      "aka": "cmgriffing",
       "topics": [
         "Full-stack web development and sometimes CLI tools. Open source projects",
         "and some SaaS startup projects."
@@ -1127,11 +1128,11 @@
         "twitter": "https://twitter.com/cmgriffing",
         "github": "https://github.com/cmgriffing",
         "website": "https://chrisgriffing.com"
-      },
-      "aka": "cmgriffing"
+      }
     },
     {
       "name": "Chrissy Lemaire",
+      "aka": "",
       "topics": [
         "PowerShell",
         "SQL"
@@ -1146,11 +1147,11 @@
       "links": {
         "twitter": "https://twitter.com/cl",
         "github": "https://github.com/potatoqualitee"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Clayton Hunt",
+      "aka": "",
       "topics": [
         "Podcast",
         "Blazor",
@@ -1169,11 +1170,11 @@
         "twitter": "https://twitter.com/ClaytonHunt_104",
         "github": "https://github.com/ClaytonHunt",
         "website": "https://6figuredev.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Codebase Alpha",
+      "aka": "Essenbee",
       "topics": [
         "C#",
         ".Net Core",
@@ -1190,11 +1191,11 @@
         "twitter": "https://twitter.com/codebasealpha",
         "github": "https://github.com/essenbee",
         "youtube": "https://www.youtube.com/channel/UCFFtfkaWjMb9UMDpPVnC1Sg"
-      },
-      "aka": "Essenbee"
+      }
     },
     {
       "name": "Codephobia",
+      "aka": "",
       "topics": [
         "Angular",
         "Typescript",
@@ -1220,11 +1221,11 @@
         "twitter": "https://twitter.com/codephobia",
         "github": "https://github.com/codephobia",
         "website": "https://codephobia.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "CodeRushed",
+      "aka": "Mark Miller",
       "topics": [
         "C#",
         ".Net Core",
@@ -1245,11 +1246,11 @@
         "twitter": "https://twitter.com/millermark",
         "github": "https://github.com/millermark",
         "coderush feature of the week (youtube)": "https://www.youtube.com/playlist?list=PL8h4jt35t1wgawacCN9wmxq1EN36CNUGk"
-      },
-      "aka": "Mark Miller"
+      }
     },
     {
       "name": "Código Falado",
+      "aka": "",
       "topics": [
         "HTML",
         "CSS",
@@ -1285,11 +1286,11 @@
       "links": {
         "twitter": "https://twitter.com/codigofalado",
         "github": "https://github.com/codigofalado"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Coding Garden with CJ",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Vue.js",
@@ -1308,11 +1309,11 @@
         "twitter": "https://twitter.com/coding_garden",
         "github": "https://github.com/w3cj",
         "website": "https://w3cj.sh/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Collin Henderson",
+      "aka": "",
       "topics": [
         "JavaScript",
         "PHP",
@@ -1330,11 +1331,11 @@
         "twitter": "https://twitter.com/syropian",
         "github": "https://github.com/syropian",
         "website": "https://syropia.net/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Corey Weathers",
+      "aka": "",
       "topics": [
         "C#",
         ".NET Core",
@@ -1355,11 +1356,11 @@
       "links": {
         "twitter": "https://twitter.com/coreylweathers",
         "github": "https://github.com/clw895"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Cory knox",
+      "aka": "",
       "topics": [
         "PowerShell",
         "C#",
@@ -1377,11 +1378,11 @@
         "twitter": "https://twitter.com/coryknox",
         "github": "https://github.com/corbob",
         "website": "https://knoxy.ca"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "C0d3Spaghetti",
+      "aka": "Ayush Chauhan",
       "topics": [
         "JavaScript",
         "Next.JS",
@@ -1401,11 +1402,11 @@
         "twitter": "https://twitter.com/heyayushh",
         "github": "https://github.com/heyayushh",
         "website": "https://heyayush.live"
-      },
-      "aka": "Ayush Chauhan"
+      }
     },
     {
       "name": "Daniel Jenkins",
+      "aka": "",
       "topics": [
         "JavasSript",
         "PHP",
@@ -1429,11 +1430,11 @@
         "itch.io": "https://honestdan.itch.io/",
         "discord": "https://discord.gg/t2ESzmr",
         "youtube": "https://www.youtube.com/channel/UCx1TRVOz6HbgwVgXxiK7WKQ"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Daniel Reis",
+      "aka": "",
       "topics": [
         "Laravel",
         "Lumen",
@@ -1454,11 +1455,11 @@
       "links": {
         "twitter": "https://www.twitter.com/danielhe4rt",
         "discord": "https://discord.gg/NUbMSb4"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Daniel Shiffman",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Processing",
@@ -1478,11 +1479,11 @@
         "twitter": "https://twitter.com/shiffman",
         "github": "https://github.com/shiffman",
         "website": "http://shiffman.net/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Daniel Stenberg",
+      "aka": "",
       "topics": [
         "C",
         "Network Tools",
@@ -1503,11 +1504,11 @@
         "twitter": "https://twitter.com/bagder",
         "github": "https://github.com/bagder",
         "website": "https://daniel.haxx.se/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Darko Meszaros",
+      "aka": "",
       "topics": [
         "AWS",
         "Cloud",
@@ -1528,11 +1529,11 @@
         "twitter": "https://twitter.com/darkosubotica",
         "github": "https://github.com/darko-mesaros",
         "website": "https://www.rup12.net/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "David Pedersen",
+      "aka": "",
       "topics": [
         "Rust",
         "Ruby",
@@ -1544,11 +1545,11 @@
         "github": "https://github.com/davidpdrsn",
         "twitter": "https://twitter.com/davidpdrsn",
         "youtube": "https://www.youtube.com/channel/UCDmSWx6SK0zCU2NqPJ0VmDQ"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "David Poindexter",
+      "aka": "roberttables",
       "topics": [
         "Node.js",
         "JavaScript",
@@ -1568,11 +1569,11 @@
         "twitter": "https://twitter.com/drpoindexter",
         "website": "https://drp3.me",
         "npx card": "https://github.com/mtheoryx/npx-drpoindexter"
-      },
-      "aka": "roberttables"
+      }
     },
     {
       "name": "DevChatter",
+      "aka": "",
       "topics": [
         "C#",
         ".NET",
@@ -1594,11 +1595,11 @@
         "twitter": "https://twitter.com/DevChatter_",
         "github": "https://github.com/DevChatter",
         "youtube": "https://www.youtube.com/channel/UCA8TsqMrOdFBv66iIuU6efA"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Developers Garage",
+      "aka": "",
       "topics": [
         "C#",
         "JavaScript",
@@ -1622,11 +1623,11 @@
         "github": "https://github.com/devsgarage",
         "youtube": "https://www.youtube.com/channel/UCp7TjW2p43aNzkMEBYJ8inw",
         "website": "https://onyxprime.github.io"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Dillon Pentz",
+      "aka": "DillonEA",
       "topics": [
         "OBS Development using C++. Also streams Python and JavaScript"
       ],
@@ -1643,11 +1644,11 @@
         "twitter": "https://twitter.com/VodBox_IO",
         "github": "https://github.com/VodBox",
         "discord": "https://discord.gg/YMAaerQ"
-      },
-      "aka": "DillonEA"
+      }
     },
     {
       "name": "DJ Adams",
+      "aka": "",
       "topics": [
         "SAP development - including integration and extension topics on SAP Business Technology Platform"
       ],
@@ -1665,11 +1666,11 @@
         "github": "https://github.com/qmacro",
         "youtube": "https://youtube.com/djadams-qmacro",
         "homepage & main blog": "https://qmacro.org"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Dmitry Figol",
+      "aka": "",
       "topics": [
         "Network programmability",
         "Network automation",
@@ -1692,11 +1693,11 @@
         "linkedin": "https://linkedin.com/in/dmfigol",
         "website": "https://dmfigol.me",
         "youtube": "https://www.youtube.com/dmfigol"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "DrunkDevs",
+      "aka": "",
       "topics": [
         "Game Development",
         "Game Maker: Studio",
@@ -1712,11 +1713,11 @@
       "links": {
         "twitter": "https://twitter.com/drunkdevs",
         "game jolt": "https://gamejolt.com/@Ink/games"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "DwayneWritesCode",
+      "aka": "",
       "topics": [
         "Open source development",
         "JavaScript",
@@ -1734,11 +1735,11 @@
         "twitter": "https://twitter.com/AbolitionOf",
         "website": "https://ilikekillnerds.com",
         "github": "https://github.com/Vheissu"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Dylan Beattie",
+      "aka": "",
       "topics": [
         "C#",
         ".NET",
@@ -1760,11 +1761,11 @@
         "twitter": "https://twitter.com/dylanbeattie",
         "website": "https://dylanbeattie.net/",
         "youtube": "https://youtube.com/dylanbeattie/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Eddie Jaoude",
+      "aka": "",
       "topics": [
         "Open Source",
         "JavaScript",
@@ -1790,11 +1791,11 @@
         "discord": "https://discordapp.com/invite/jVwPDFd",
         "youtube": "http://youtube.com/eddiejaoude",
         "instagram": "https://www.instagram.com/eddiejaoude/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Ekaterina Sychenko",
+      "aka": "",
       "topics": [
         "JavaScript",
         "TypeScript",
@@ -1815,11 +1816,11 @@
       "links": {
         "github": "https://github.com/visiongirles",
         "youtube": "https://www.youtube.com/user/duckate/videos"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Emanuele Bartolesi",
+      "aka": "",
       "topics": [
         "C#",
         ".NET Core",
@@ -1842,11 +1843,11 @@
         "github": "https://github.com/kasuken",
         "website": "http://dev.to/kasuken",
         "youtube": "https://www.youtube.com/user/emanuelebartolesi/videos"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Eralp Karaduman",
+      "aka": "",
       "topics": [
         "Mobile App Development: iOS",
         "Swift",
@@ -1872,11 +1873,11 @@
         "twitter": "https://twitter.com/erikstmartin",
         "github": "https://github.com/erikstmartin",
         "website": "https://erik.dev/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Eser Ozvataf",
+      "aka": "",
       "topics": [
         "JavaScript",
         "C#",
@@ -1904,11 +1905,11 @@
         "github": "https://github.com/eserozvataf",
         "website": "https://eser.ozvataf.com",
         "youtube": "https://www.youtube.com/c/EserOzvataf"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Exxjob",
+      "aka": "",
       "topics": [
         "Kotlin",
         "Solidity",
@@ -1927,11 +1928,11 @@
       "links": {
         "twitter": "https://twitter.com/exxjob",
         "github": "https://github.com/exxjob"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Feross Aboukhadijeh",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -1951,11 +1952,11 @@
         "github": "https://github.com/feross",
         "website": "https://feross.org/",
         "patreon": "https://www.patreon.com/feross"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Ferris",
+      "aka": "",
       "topics": [
         "Emulator Development",
         "Demoscene Tools",
@@ -1978,11 +1979,11 @@
         "youtube": "https://www.youtube.com/channel/UC4mpLlHn0FOekNg05yCnkzQ",
         "pouet": "http://www.pouet.net/user.php?who=16820",
         "patreon": "https://www.patreon.com/ferrisstreamsstuff"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Fletcher",
+      "aka": "IAmFletcher",
       "topics": [
         "JavaScript",
         "Node",
@@ -1999,11 +2000,11 @@
         "twitter": "https://twitter.com/IAmFletcher_",
         "github": "https://github.com/IAmFletcher",
         "discord": "https://discord.gg/5A3NKHJ"
-      },
-      "aka": "IAmFletcher"
+      }
     },
     {
       "name": "Frank Boucher",
+      "aka": "",
       "topics": [
         "Microsoft Azure",
         "C#",
@@ -2029,11 +2030,11 @@
         "blog - fr": "http://www.cloudenfrancais.com/",
         "instagram": "https://www.instagram.com/frankysnotes/",
         "patreon": "https://www.patreon.com/fboucheros"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Franziska Hinkelmann",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -2052,11 +2053,11 @@
       "links": {
         "twitter": "https://twitter.com/fhinkel",
         "youtube": "https://www.youtube.com/channel/UCRVQQJtsbCBF0tL7j0fEGpg"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Freya Holmér",
+      "aka": "",
       "topics": [
         "Game Development",
         "Unity",
@@ -2081,11 +2082,11 @@
         "discord": "https://discord.gg/v5VWuga",
         "instagram": "https://www.instagram.com/freya_holmer/",
         "patreon": "https://www.patreon.com/acegikmo"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Gary Ewan Park",
+      "aka": "",
       "topics": [
         "C#",
         ".NET",
@@ -2106,11 +2107,11 @@
         "github": "https://github.com/gep13",
         "blog": "https://gep13.co.uk",
         "youtube": "https://www.youtube.com/channel/UCO72yJoksHHEDfFJyxTDnqQ"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Gary Hockin",
+      "aka": "",
       "topics": [
         "PHP",
         "Twilio",
@@ -2127,11 +2128,11 @@
         "twitter": "https://twitter.com/geeh",
         "github": "https://github.com/geeh",
         "blog": "https://blog.hock.in/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Gary Kramlich",
+      "aka": "",
       "topics": [
         "Pidgin Development",
         "Convey Development",
@@ -2159,11 +2160,11 @@
         "discord": "https://discord.gg/gqWBRDW",
         "patreon": "https://www.patreon.com/rw_grim",
         "pidgin": "https://www.pidgin.im"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Gavin Barron",
+      "aka": "",
       "topics": [
         "Web Development",
         "C#",
@@ -2182,11 +2183,11 @@
         "twitter": "https://twitter.com/gavinbarron",
         "github": "https://github.com/gavinbarron",
         "website": "https://gavinb.net"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Geoffrey Huntley",
+      "aka": "",
       "topics": [
         "Haskell",
         "Reactive Extensions",
@@ -2216,11 +2217,11 @@
         "website": "https://www.ghuntley.com",
         "github": "https://github.com/ghuntley",
         "patreon": "https://www.patreon.com/ghuntley"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Giovanny Gongora",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -2238,11 +2239,11 @@
         "twitter": "https://twitter.com/gioyik",
         "github": "https://github.com/gioyik",
         "website": "https://gioyik.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Go_Maestro_Go",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -2306,11 +2307,11 @@
         "meditation blog": "http://www.christianmeditates.com",
         "patreon": "https://www.patreon.com/gomaestrogo",
         "streamlabs": "https://streamlabs.com/go_maestro_go"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Guy Royse",
+      "aka": "",
       "topics": [
         "Redis",
         "JavaScript",
@@ -2327,11 +2328,11 @@
       "links": {
         "twitter": "https://twitter.com/guyroyse",
         "github": "https://github.com/guyroyse"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Gwen Frey",
+      "aka": "",
       "topics": [
         "Game Development",
         "Unreal Blueprint",
@@ -2346,11 +2347,11 @@
       "languages": [],
       "links": {
         "twitter": "https://twitter.com/diregoldfish"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Gynvael Coldwind",
+      "aka": "",
       "topics": [
         "Software development - Python",
         "C",
@@ -2373,11 +2374,11 @@
         "github": "https://github.com/gynvael",
         "website": "http://gynvael.coldwind.pl/",
         "facebook": "https://www.facebook.com/GynvaelPL/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "HardlyDifficult",
+      "aka": "",
       "topics": [
         "Game Development (Unity3D",
         "C#)",
@@ -2396,11 +2397,11 @@
         "github": "https://github.com/hardlydifficult",
         "website": "http://hardlydifficult.com/",
         "youtube": "http://youtube.com/HardlyDifficult"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Holden Karau",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -2415,11 +2416,11 @@
         "twitter": "https://twitter.com/holdenkarau",
         "github": "https://github.com/holdenk",
         "youtube": "https://www.youtube.com/channel/UCSrCrNswosZaD7-IufFp2AA"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "HowToCodeWell",
+      "aka": "Peter Fisher",
       "topics": [],
       "streaming_platforms": [
         {
@@ -2438,11 +2439,11 @@
         "youtube": "https://www.youtube.com/howtocodewell",
         "facebook": "https://www.facebook.com/howtocodewell",
         "instagram": "http://instagram.com/howtocodewell"
-      },
-      "aka": "Peter Fisher"
+      }
     },
     {
       "name": "Huntabyte",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -2458,11 +2459,11 @@
         "twitter": "https://twitter.com/huntabyte",
         "website": "https://huntabyte.com/",
         "discord": "discord.gg/4ywz6JhPF2"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Ian Lovett",
+      "aka": "",
       "topics": [
         "JavaScript UI - Angular",
         "React",
@@ -2484,11 +2485,11 @@
       "links": {
         "twitter": "https://www.twitter.com/_ilovett",
         "github": "https://github.com/ilovett"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "iDevelopThings",
+      "aka": "",
       "topics": [
         "PHP",
         "JavaScript",
@@ -2507,11 +2508,11 @@
         }
       ],
       "languages": [],
-      "links": {},
-      "aka": ""
+      "links": {}
     },
     {
       "name": "incompetent_ian",
+      "aka": "",
       "topics": [
         "Python",
         "JavaScript",
@@ -2533,11 +2534,11 @@
         "twitter": "https://twitter.com/ianrufus",
         "github": "https://github.com/ianrufus",
         "youtube": "https://www.youtube.com/channel/UCmRJyLjnQ035ng6XP295zXg"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jack Mott",
+      "aka": "",
       "topics": [
         "Teaching programming basics",
         "data structures",
@@ -2558,11 +2559,11 @@
         }
       ],
       "languages": [],
-      "links": {},
-      "aka": ""
+      "links": {}
     },
     {
       "name": "Jason Lengstorf",
+      "aka": "",
       "topics": [
         "GatsbyJS (React) development"
       ],
@@ -2578,11 +2579,11 @@
         "github": "https://github.com/jlengstorf",
         "website": "https://lengstorf.com",
         "youtube": "https://www.youtube.com/channel/UCnty0z0pNRDgnuoirYXnC5A"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jeff Fritz",
+      "aka": "",
       "topics": [
         "C#",
         ".NET",
@@ -2607,11 +2608,11 @@
         "github": "https://github.com/csharpfritz",
         "website": "http://jeffreyfritz.com/",
         "youtube": "https://www.youtube.com/channel/UCfvJirlbRTN-bU9sMWMb_ZQ"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jeff Lindsay",
+      "aka": "",
       "topics": [
         "Open Source",
         "Game Development",
@@ -2632,11 +2633,11 @@
       "links": {
         "twitter": "https://twitter.com/progrium",
         "github": "https://github.com/progrium"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jeff Panici",
+      "aka": "",
       "topics": [
         "C",
         "C++",
@@ -2661,11 +2662,11 @@
       ],
       "links": {
         "github": "https://github.com/nybblesio"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jen Tong",
+      "aka": "",
       "topics": [
         "Python",
         "JavaScript",
@@ -2684,11 +2685,11 @@
         "github": "https://github.com/mimming",
         "youtube": "https://www.youtube.com/c/mimming",
         "website": "https://mimming.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jesse Skinner",
+      "aka": "",
       "topics": [
         "Full stack web development",
         "JavaScript",
@@ -2713,11 +2714,11 @@
         "twitter": "https://twitter.com/jesseskinner",
         "github": "https://github.com/jesseskinner",
         "website": "https://codingwithjesse.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jesse Weigel",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -2736,11 +2737,11 @@
         "twitter": "https://twitter.com/JesseRWeigel",
         "instagram": "https://www.instagram.com/jesse.weigel/",
         "github (freecodecamp)": "https://github.com/fus-marcom/franciscan-react"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jessica Mak",
+      "aka": "",
       "topics": [
         "C++",
         "OpenGL",
@@ -2759,11 +2760,11 @@
         "twitter": "https://twitter.com/mango_lychee",
         "discord": "https://discord.gg/AxR74yp",
         "donations": "https://streamlabs.com/jessicamak"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jochen Lillich",
+      "aka": "",
       "topics": [
         "DevOps/SRE - Chef",
         "Docker",
@@ -2786,11 +2787,11 @@
         "mastodon": "https://geekdom.social/@geewiz",
         "github": "https://github.com/geewiz",
         "website": "https://www.geewiz.dev"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Joe Bew",
+      "aka": "",
       "topics": [
         "Test-Driven Development",
         "Clean Code",
@@ -2808,11 +2809,11 @@
         "twitter": "https://twitter.com/joebew42",
         "github": "https://github.com/joebew42",
         "website": "https://joebew42.github.io/twitch/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "John Callaway",
+      "aka": "",
       "topics": [
         "Podcast",
         "Test-Driven Development",
@@ -2830,11 +2831,11 @@
         "twitter": "https://twitter.com/matsubonsai",
         "github": "https://github.com/ovation22",
         "website": "https://6figuredev.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jon Ash",
+      "aka": "",
       "topics": [
         "Podcast",
         "Kubernetes",
@@ -2854,11 +2855,11 @@
         "twitter": "https://twitter.com/ashjonm",
         "github": "https://github.com/ashjonm",
         "website": "https://6figuredev.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jon Gjengset",
+      "aka": "",
       "topics": [
         "Rust"
       ],
@@ -2877,11 +2878,11 @@
         "github": "https://github.com/jonhoo",
         "twitter": "https://twitter.com/jonhoo",
         "website": "https://thesquareplanet.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jonathan Blow",
+      "aka": "",
       "topics": [
         "Game Development",
         "Language Developement",
@@ -2898,11 +2899,11 @@
       "languages": [],
       "links": {
         "twitter": "https://twitter.com/Jonathan_Blow"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jordan Lewis",
+      "aka": "",
       "topics": [
         "Databases",
         "Database Programming"
@@ -2923,11 +2924,11 @@
         "instagram": "https://instagram.com/jordanthelewis/",
         "linkedin": "https://www.linkedin.com/in/jordanthelewis/",
         "email": "largedatabank@gmail.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Jorge Cano",
+      "aka": "",
       "topics": [
         "Angular",
         "Javascript",
@@ -2945,11 +2946,11 @@
         "youtube": "https://www.youtube.com/channel/UCdp9sM22GW5uIOaU9eZ7n6w",
         "twitter": "https://twitter.com/jorgeucano",
         "medium": "https://medium.com/@jorgeucano"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Joseph Guadagno",
+      "aka": "",
       "topics": [
         "C#",
         ".NET",
@@ -2971,11 +2972,11 @@
         "twitter": "https://twitter.com/jguadagno",
         "website": "https://www.josephguadagno.net",
         "github": "https://www.github.com/jguadagno"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Josh Hawkins",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -2996,11 +2997,11 @@
         "twitter": "https://twitter.com/hawkinjs",
         "github": "https://github.com/hawkins",
         "website": "https://hawkins.is"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Josh Medeski",
+      "aka": "",
       "topics": [
         "Web developer teaching how to better use the terminal",
         "neovim",
@@ -3019,11 +3020,11 @@
         "github": "https://github.com/joshmedeski",
         "website": "https://joshmedeski.com",
         "youtube": "https://www.youtube.com/@JoshMedeski"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Josh Kupka",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Building a custom streaming service"
@@ -3040,11 +3041,11 @@
         "github": "https://github.com/JoshKupka",
         "facebook": "https://facebook.com/JoshKupkaTTV",
         "discord": "https://discord.gg/ZqmVHsr"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Josh Justice",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Rails",
@@ -3062,11 +3063,11 @@
         "twitter": "https://twitter.com/codingitwrong",
         "github": "https://github.com/codingitwrong",
         "website": "https://codingitwrong.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Josh Wulf",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -3079,11 +3080,11 @@
         "twitter": "https://twitter.com/sitapati",
         "github": "https://github.com/jwulf",
         "website": "https://www.magikcraft.io"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Julian Duque",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -3099,11 +3100,11 @@
       "links": {
         "twitter": "https://twitter.com/julian_duque/",
         "github": "https://github.com/julianduque/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "KalleHallden",
+      "aka": "",
       "topics": [
         "Python",
         "Flutter",
@@ -3124,11 +3125,11 @@
       "links": {
         "twitter": "https://twitter.com/KalleHallden",
         "instagram": "https://instagram.com/kallehallden"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "KensoDev",
+      "aka": "",
       "topics": [
         "Advanced Devops - Python",
         "Terraform",
@@ -3148,11 +3149,11 @@
       "links": {
         "twitter": "https://twitter.com/KensoDev",
         "github": "https://github.com/KensoDev"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Kent C. Dodds",
+      "aka": "",
       "topics": [
         "JavaScript",
         "React",
@@ -3174,11 +3175,11 @@
         "newsletter": "http://kcd.im/news",
         "blog": "https://blog.kentcdodds.com",
         "youtube": "https://www.youtube.com/c/kentcdodds-vids"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Keraf",
+      "aka": "",
       "topics": [
         "JavaScript",
         "C#",
@@ -3199,11 +3200,11 @@
         "twitter": "https://twitter.com/iamkeraf",
         "github": "https://github.com/keraf",
         "website": "https://ker.af/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Kevin Griffin",
+      "aka": "",
       "topics": [
         "C#",
         ".NET",
@@ -3223,11 +3224,11 @@
         "twitter": "https://twitter.com/1kevgriff",
         "github": "https://github.com/1kevgriff",
         "website": "https://kevgriffin.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "KeyFramers",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -3241,11 +3242,11 @@
         "twitter(@davidkpiano)": "https://twitter.com/davidkpiano",
         "twitter(@shshaw)": "https://twitter.com/shshaw",
         "patreon": "https://www.patreon.com/keyframers"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Kris Nova",
+      "aka": "",
       "topics": [
         "Go",
         "Rust",
@@ -3268,11 +3269,11 @@
         "website": "https://nivenly.com/",
         "discord": "https://discord.com/invite/yqpEM494RP",
         "youtube": "https://www.youtube.com/@KrisNovaLive"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Krzysztof 'Chris' Cieslak",
+      "aka": "",
       "topics": [
         "F#",
         ".Net",
@@ -3292,11 +3293,11 @@
         "website": "http://kcieslak.io/",
         "website - ionide": "https://ionide.io/",
         "opencollective": "https://opencollective.com/ionide"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Kyle Shevlin",
+      "aka": "",
       "topics": [
         "React",
         "JavaScript",
@@ -3314,11 +3315,11 @@
         "twitter": "https://twitter.com/kyleshevlin",
         "github": "https://github.com/kyleshevlin",
         "website": "https://kyleshevlin.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Laur Spilca",
+      "aka": "",
       "topics": [
         "Java",
         "Spring"
@@ -3336,11 +3337,11 @@
         "twitter": "https://twitter.com/laurspilca",
         "github": "https://github.com/lspil",
         "linkedin": "https://www.linkedin.com/in/lauren%C5%A3iu-spilc%C4%83-01a931107/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Layla Porter",
+      "aka": "",
       "topics": [
         "C#",
         "Javascript",
@@ -3359,11 +3360,11 @@
       "links": {
         "twitter": "https://twitter.com/laylacodesit",
         "github": "https://github.com/laylacodesit"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Lazar Nikolov",
+      "aka": "",
       "topics": [
         "JavaScript",
         "TypeScript",
@@ -3381,11 +3382,11 @@
       "links": {
         "twitter": "https://twitter.com/nikolovlazar",
         "website": "https://www.nikolovlazar.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Leomendesm",
+      "aka": "",
       "topics": [
         "Javascript",
         "Web Development",
@@ -3406,11 +3407,11 @@
         "twitter": "https://twitter.com/_leomendesm",
         "github": "https://github.com/leomendesm",
         "website": "https://leomendesm.github.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Liz Phillips",
+      "aka": "Illuminated Space",
       "topics": [
         "JavaScript",
         "Gatsby",
@@ -3432,11 +3433,11 @@
         "twitter": "https://twitter.com/lizcodes",
         "github": "https://github.com/illuminatedspace",
         "patreon": "https://www.patreon.com/illuminatedspace"
-      },
-      "aka": "Illuminated Space"
+      }
     },
     {
       "name": "Lizzie Siegle",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Swift",
@@ -3457,11 +3458,11 @@
         "twitter": "https://twitter.com/lizziepika",
         "github": "https://github.com/elizabethsiegle",
         "website": "https://elizabethsiegle.github.io"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Lucas Montano",
+      "aka": "",
       "topics": [
         "Android",
         "Node.js",
@@ -3482,11 +3483,11 @@
         "github": "https://github.com/lucasmontano",
         "twitter": "https://twitter.com/lucas_montano",
         "youtube": "https://www.youtube.com/channel/UCyHOBY6IDZF9zOKJPou2Rgg"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Luke Gorrie",
+      "aka": "",
       "topics": [
         "C",
         "Lua",
@@ -3506,11 +3507,11 @@
         "twitter": "https://twitter.com/lukego",
         "github": "https://github.com/lukego",
         "website": "http://www.lukego.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Marek Rogalski",
+      "aka": "",
       "topics": [
         "C++",
         "Python",
@@ -3540,11 +3541,11 @@
       "links": {
         "github": "https://github.com/mafik",
         "twitter": "https://twitter.com/mafikpl"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Mark Kraus",
+      "aka": "",
       "topics": [
         "PowerShell",
         "C#",
@@ -3570,11 +3571,11 @@
         "github": "https://github.com/markekraus",
         "linkedin": "https://www.linkedin.com/in/markekraus/",
         "blog": "http://get-powershellblog.blogspot.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Mark Mandel",
+      "aka": "",
       "topics": [
         "Game Development",
         "Kubernetes",
@@ -3599,11 +3600,11 @@
         "github": "https://github.com/markmandel",
         "linkedin": "https://www.linkedin.com/in/marksmandel/",
         "blog": "https://www.compoundtheory.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Mark Rendle",
+      "aka": "",
       "topics": [
         "C#",
         "Blazor",
@@ -3622,11 +3623,11 @@
       ],
       "links": {
         "twitter": "https://twitter.com/markrendle"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Marko Pavlovic",
+      "aka": "",
       "topics": [
         "Web Development. Python",
         "C++",
@@ -3654,11 +3655,11 @@
         "website": "https://shiva.codes",
         "twitter": "https://twitter.com/Mark0x1",
         "github": "https://github.com/MarkoShiva"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Masood Sadri",
+      "aka": "",
       "topics": [
         "Web Development",
         "JavaScript",
@@ -3678,11 +3679,11 @@
         "twitter": "https://twitter.com/MasoodSadri",
         "youtube": "https://www.youtube.com/user/masoodsadri",
         "website": "http://frontcast.ir/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Matt Cowley",
+      "aka": "",
       "topics": [
         "Maintaing Open Source Projects",
         "Node.js",
@@ -3705,11 +3706,11 @@
         "twitter": "https://twitter.com/MattIPv4",
         "github": "https://github.com/MattIPv4",
         "website": "https://mattcowley.co.uk/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Matt Groves",
+      "aka": "",
       "topics": [
         "Databases",
         "Couchbase",
@@ -3735,11 +3736,11 @@
         "github": "https://github.com/mgroves",
         "blog/podcast": "https://crosscuttingconcerns.com",
         "youtube": "http://bit.ly/grovestube"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Matt Layman",
+      "aka": "",
       "topics": [
         "Building Software as a Service (SaaS) with Python and Django"
       ],
@@ -3757,11 +3758,11 @@
         "twitter": "https://twitter.com/mblayman",
         "github": "https://github.com/mblayman",
         "youtube playlist": "https://www.youtube.com/watch?v=fNEZ_1dmVyE&list=PLFcKEo4b_n1wQA6lKtSqCq1dTMq1c2Lmw"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Matt Podwysocki",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Reactive Extensions",
@@ -3790,11 +3791,11 @@
         "twitter": "https://twitter.com/mattpodwysocki",
         "github": "https://github.com/mattpodwysocki",
         "youtube channel": "https://www.youtube.com/user/matthewpodwysocki"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Matthew Brandt",
+      "aka": "mattytwoshoes",
       "topics": [
         "JavaScript",
         "Databases",
@@ -3819,11 +3820,11 @@
         "polywork": "https://www.polywork.com/mattytwoshoes",
         "youtube": "https://www.youtube.com/c/mattytwoshoes",
         "github": "https://github.com/matthewbrandt"
-      },
-      "aka": "mattytwoshoes"
+      }
     },
     {
       "name": "Mattias Petter Johansson",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -3847,11 +3848,11 @@
         "github": "https://github.com/mpj",
         "githubgist": "https://gist.github.com/mpj",
         "website": "https://about.me/mpj"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "MechJack",
+      "aka": "",
       "topics": [
         "Java",
         "JavaScript",
@@ -3874,11 +3875,11 @@
         "thingiverse": "https://www.thingiverse.com/MechJack/about",
         "twitter": "https://twitter.com/mechjacktv",
         "youtube": "https://www.youtube.com/channel/UCYi1VMWVuFTySaJ3tOqOb_w"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Micah Elizabeth Scott",
+      "aka": "scanlime",
       "topics": [
         "Reverse Engineering",
         "Rust",
@@ -3901,11 +3902,11 @@
         "github": "https://github.com/scanlime",
         "website": "http://scanlime.org",
         "patreon": "https://www.patreon.com/scanlime"
-      },
-      "aka": "scanlime"
+      }
     },
     {
       "name": "Michael Jolley",
+      "aka": "BaldBeardedBuilder",
       "topics": [
         "C#",
         "JavaScript",
@@ -3927,11 +3928,11 @@
         "twitter": "https://twitter.com/michaeljolley",
         "github": "https://github.com/michaeljolley",
         "website": "https://michaeljolley.com"
-      },
-      "aka": "BaldBeardedBuilder"
+      }
     },
     {
       "name": "Mike Conley",
+      "aka": "",
       "topics": [
         "Firefox Development",
         "JavaScript",
@@ -3963,11 +3964,11 @@
         "github": "http://github.com/mikeconley/",
         "youtube": "https://www.youtube.com/channel/UCTDXvmarLFnox4AO0w2NuiQ",
         "website": "https://www.mikeconley.ca/blog"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "MishManners",
+      "aka": "",
       "topics": [
         "Hackathons",
         "conference news",
@@ -3996,11 +3997,11 @@
         "youtube": "https://www.youtube.com/c/MishManners",
         "discord": "https://discordapp.com/invite/f4NFzFt",
         "website": "http://mishmanners.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Nicholas Brochu",
+      "aka": "",
       "topics": [
         "Python",
         "Serpent.AI Framework Dev",
@@ -4019,11 +4020,11 @@
         "twitter": "https://twitter.com/Serpent_AI",
         "github": "https://github.com/nbrochu",
         "website": "http://serpent.ai"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "mmatt",
+      "aka": "",
       "topics": [
         "Python",
         "Discord bots",
@@ -4040,11 +4041,11 @@
       "links": {
         "github": "https://github.com/mmattbtw",
         "project website": "http://doobbot.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Mohamed Elsherif",
+      "aka": "",
       "topics": [
         "Software Engineering topics and discussions",
         "podcast and some times video tutorials."
@@ -4062,11 +4063,11 @@
         "podcast": "askdeveloper.com",
         "facebook": "facebook.com/askdeveloper",
         "twitter": "twitter.com/bashmohandes"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Nick Busey",
+      "aka": "",
       "topics": [
         "PHP",
         "NodeJS",
@@ -4089,11 +4090,11 @@
         "website": "http://nickbusey.com",
         "youtube": "https://www.youtube.com/channel/UCMdTn6st3HoGkvH95IhrjbQ",
         "patreon": "https://www.patreon.com/NickBusey"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Nicolai Parlog",
+      "aka": "",
       "topics": [
         "Java",
         "occasionally JavaScript",
@@ -4113,11 +4114,11 @@
         "youtube": "https://www.youtube.com/c/codefx",
         "medium": "https://medium.com/codefx-weekly",
         "website": "https://blog.codefx.org/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Ninjabunny9000",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -4133,11 +4134,11 @@
         "github": "https://github.com/NinjaBunny9000",
         "twitter": "https://twitter.com/ninjabunny9000",
         "discord": "https://discord.gg/UEUFAUV"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "nmarulo",
+      "aka": "",
       "topics": [
         "JAVA",
         "PHP",
@@ -4158,11 +4159,11 @@
         "github": "https://github.com/nmarulo",
         "twitter": "https://twitter.com/nmarulo",
         "website": "http://softn.red"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "nullpointer128",
+      "aka": "",
       "topics": [
         "Javascript",
         "flutter",
@@ -4182,11 +4183,11 @@
       "links": {
         "discord": "http://discord.gg/XNqfcQW",
         "twitter": "http://twitter.com/nullpointer256"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Patrick Prémartin",
+      "aka": "",
       "topics": [
         "Delphi",
         "PHP",
@@ -4210,11 +4211,11 @@
         "youtube developpeur pascal": "https://www.youtube.com/channel/UCk_LmkBB90jdEdmfF77W6qQ",
         "blog": "https://developpeur-pascal.fr",
         "vod": "https://serialstreameur.fr"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Pavithra Kodmad",
+      "aka": "",
       "topics": [
         "JavaScript",
         "CSS",
@@ -4231,11 +4232,11 @@
         "website": "http://pavithrakodmad.com",
         "twitter": "https://twitter.com/PKodmad",
         "github": "https://github.com/pksjce"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Pearly Owl",
+      "aka": "",
       "topics": [
         "iOS",
         "Swift",
@@ -4251,11 +4252,11 @@
       "links": {
         "twitter": "https://twitter.com/Pearly_Owl",
         "github": "https://github.com/NadzeyaD"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Per Vognsen",
+      "aka": "",
       "topics": [
         "Building system from scratch",
         "C",
@@ -4278,11 +4279,11 @@
         "discord": "https://discord.gg/7TSA6ZF",
         "youtube": "https://youtube.com/pervognsen",
         "forum": "https://bitwise.handmade.network/forums"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Phil Nash",
+      "aka": "",
       "topics": [
         "IoT",
         "Web Development",
@@ -4304,11 +4305,11 @@
         "website": "https://philna.sh/",
         "blog": "https://philna.sh/blog/",
         "dev": "https://dev.to/philnash"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Pirate Software",
+      "aka": "Jason Thor Hall",
       "topics": [
         "Game Maker Studio",
         "Game Development",
@@ -4329,11 +4330,11 @@
         "merch": "https://piratesoftware.bigcartel.com/products",
         "ko-fi": "https://ko-fi.com/piratesoftware",
         "youtube": "https://www.youtube.com/@PirateSoftware"
-      },
-      "aka": "Jason Thor Hall"
+      }
     },
     {
       "name": "PixelogicDev",
+      "aka": "",
       "topics": [
         "iOS",
         "Swift",
@@ -4353,11 +4354,11 @@
       "links": {
         "twitter": "https://twitter.com/alec_dilanchian",
         "github": "https://github.com/PixelogicDev"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Plaintextnerds",
+      "aka": "",
       "topics": [
         "Python",
         "C++",
@@ -4382,11 +4383,11 @@
         "gitlab": "https://gitlab.com/plaintextnerds",
         "blog": "https://blog.plaintextnerds.com",
         "website": "https://www.geoip.network/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Rachael Tatman",
+      "aka": "",
       "topics": [
         "data science\n- journal club"
       ],
@@ -4400,11 +4401,11 @@
       "links": {
         "twitter": "https://twitter.com/rctatman",
         "github": "https://github.com/rctatman"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "RadicalFishGames",
+      "aka": "",
       "topics": [
         "Game Development (JavaScript",
         "WebGL) (Game: CrossCode)"
@@ -4420,11 +4421,11 @@
         "twitter": "https://twitter.com/RadicalFishGame",
         "website": "http://www.radicalfishgames.com/",
         "youtube": "https://www.youtube.com/user/RadicalFishGames"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Ragnar Thor",
+      "aka": "",
       "topics": [
         "JavaScript",
         "React",
@@ -4442,11 +4443,11 @@
       "links": {
         "twitter": "https://twitter.com/rthor",
         "github": "https://github.com/rthor"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Randall Hunt",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -4463,11 +4464,11 @@
         "twitter": "https://twitter.com/jrhunt",
         "github": "https://github.com/ranman",
         "youtube": "https://www.youtube.com/channel/UC-yKovfbYEWyD_pXh9n7nHA"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Ricardo Tavares",
+      "aka": "",
       "topics": [],
       "streaming_platforms": [
         {
@@ -4487,11 +4488,11 @@
       "links": {
         "github": "https://github.com/rjgtav",
         "linkedin": "https://www.linkedin.com/in/rjgtav/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Robin Pokorny",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Functional Programming",
@@ -4511,11 +4512,11 @@
         "github": "https://github.com/robinpokorny",
         "website": "https://robinpokorny.com/",
         "youtube": "https://www.youtube.com/c/robinpokorny"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Robin Thomas",
+      "aka": "",
       "topics": [
         "FOSS",
         "JavaScript Frameworks",
@@ -4534,11 +4535,11 @@
       ],
       "links": {
         "linktree": "https://bit.ly/JS-links"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Rúben Gomes",
+      "aka": "",
       "topics": [
         "Node.js",
         "JavaScript",
@@ -4559,11 +4560,11 @@
         "discord": "https://discord.gg/4qDQdXu",
         "website": "https://rubengomes10.github.io",
         "github": "https://github.com/rubengomex"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Russell Hay",
+      "aka": "",
       "topics": [
         "Rust",
         "Functional Programming",
@@ -4582,11 +4583,11 @@
         "github": "https://github.com/RussTheAerialist",
         "website": "https://russellhay.com",
         "rust blog": "https://stainless.io"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "RyanWarnerCodes",
+      "aka": "",
       "topics": [
         "Web design and development",
         "JavaScript",
@@ -4611,11 +4612,11 @@
         "dribbble": "https://dribbble.com/RyanWarnerCodes",
         "figma": "https://figma.com/@RyanWarner",
         "github": "https://github.com/RyanWarner"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Sallar Kaboli",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -4638,11 +4639,11 @@
         "twitter": "https://twitter.com/sallar",
         "github": "https://github.com/sallar",
         "website": "https://sallar.me"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Sch3lpSC2",
+      "aka": "",
       "topics": [
         "Kotlin",
         "VueJS",
@@ -4659,11 +4660,11 @@
       "links": {
         "twitter": "https://twitter.com/TimSchraepen",
         "github": "https://github.com/sch3lp"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Sean Larkin",
+      "aka": "",
       "topics": [
         "Webpack",
         "OSS",
@@ -4680,11 +4681,11 @@
       "links": {
         "twitter": "https://twitter.com/TheLarkInn",
         "github": "https://github.com/TheLarkInn"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Sébastien Rancoud",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -4707,11 +4708,11 @@
       "links": {
         "twitter": "https://twitter.com/rancoud",
         "github": "https://github.com/rancoud"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Sebastian Krzyżanowski",
+      "aka": "",
       "topics": [
         "JavaScript",
         "React",
@@ -4731,11 +4732,11 @@
       ],
       "links": {
         "github": "https://github.com/vFujin"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Sergio Cinos",
+      "aka": "",
       "topics": [
         "Node.js",
         "React",
@@ -4757,11 +4758,11 @@
         "twitter": "https://twitter.com/scinos",
         "github": "https://github.com/scinos/",
         "website": "https://www.youtube.com/channel/UCWWgBvd400EdnUF791ZjSeg"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Silent_Coyote",
+      "aka": "",
       "topics": [
         "C++",
         "Game Development",
@@ -4786,11 +4787,11 @@
         "twitter": "https://twitter.com/HelloKyYT",
         "github": "https://github.com/RedactedProfile/",
         "website": "https://redacteddevworks.ca"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Shinmera",
+      "aka": "",
       "topics": [
         "Game Development",
         "Common Lisp",
@@ -4801,11 +4802,11 @@
       "links": {
         "github": "https://github.com/Shinmera/",
         "website": "http://shinmera.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Shirley Wu",
+      "aka": "",
       "topics": [
         "Data Visualisation (DataViz)",
         "JavaScript",
@@ -4824,11 +4825,11 @@
         "youtube": "https://www.youtube.com/user/sxywu",
         "#shirleychats": "https://twitter.com/hashtag/ShirleyChats",
         "website": "http://sxywu.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Simeon Vincent",
+      "aka": "",
       "topics": [
         "JavaScript",
         "CSS",
@@ -4848,11 +4849,11 @@
         "twitter": "https://twitter.com/dotproto",
         "github": "https://github.com/dotproto",
         "website": "https://dotproto.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Sir Lynix Van Frietjes",
+      "aka": "",
       "topics": [
         "C++",
         "Lua",
@@ -4873,11 +4874,11 @@
         "github": "https://github.com/DrLynix",
         "twitter": "https://twitter.com/SirLynix",
         "website": "https://sirlynixvanfrietjes.be"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Siva",
+      "aka": "",
       "topics": [
         "ML",
         "IoT",
@@ -4896,11 +4897,11 @@
         "twitter": "https://twitter.com/ksivamuthu",
         "github": "https://github.com/ksivamuthu",
         "youtube": "https://www.youtube.com/channel/UCTWEip7qMz2HP-0daYA8nvA"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "SkillVid",
+      "aka": "",
       "topics": [
         "Javascript",
         "Adobe Illustrator"
@@ -4917,11 +4918,11 @@
       "links": {
         "twitter": "https://twitter.com/skillvid",
         "website": "https://skillvid.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Sorskoot",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -4942,11 +4943,11 @@
         "github": "https://github.com/sorskoot",
         "youtube": "https://www.youtube.com/c/sorskoot",
         "website": "https://timmykokke.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Stan Daniels-Roth",
+      "aka": "",
       "topics": [
         "Web Development",
         "JavaScript",
@@ -4968,11 +4969,11 @@
         "github": "https://github.com/mrstandu33",
         "instagram": "https://www.instagram.com/stan_danielsroth",
         "website": "https://daniels-roth-stan.fr"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Suz Hinton",
+      "aka": "",
       "topics": [
         "IoT",
         "Web Development",
@@ -4993,11 +4994,11 @@
         "github": "https://github.com/noopkat",
         "website": "http://noopkat.com/",
         "newsletter": "https://tinyletter.com/noopkat"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Swizec Teller",
+      "aka": "",
       "topics": [
         "JavaScript",
         "React",
@@ -5020,11 +5021,11 @@
         "twitter": "https://twitter.com/swizec",
         "github": "https://github.com/Swizec",
         "website": "https://swizec.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Syanoks",
+      "aka": "",
       "topics": [
         "Operating System Development",
         "C",
@@ -5043,11 +5044,11 @@
         }
       ],
       "languages": [],
-      "links": {},
-      "aka": ""
+      "links": {}
     },
     {
       "name": "Tae'lur Alexis",
+      "aka": "",
       "topics": [
         "JavaScript"
       ],
@@ -5063,11 +5064,11 @@
         "github": "https://github.com/cyberbarbie",
         "youtube": "https://www.youtube.com/taelur-alexis",
         "dev.to": "https://dev.to/taeluralexis"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Talk2MeGooseman",
+      "aka": "Erik Guzman",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -5087,11 +5088,11 @@
         "twitter": "https://twitter.com/talk2megooseman",
         "github": "https://github.com/talk2megooseman",
         "discord": "https://discord.gg/j86Rmva"
-      },
-      "aka": "Erik Guzman"
+      }
     },
     {
       "name": "Tanya Janca",
+      "aka": "",
       "topics": [
         "Web Security",
         "Azure",
@@ -5108,11 +5109,11 @@
         "twitter": "https://twitter.com/shehackspurple",
         "youtube": "https://aka.ms/DevSlopShow",
         "website": "https://devslop.co/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Ted M. Young",
+      "aka": "",
       "topics": [
         "Java",
         "Spring Boot",
@@ -5140,11 +5141,11 @@
         "website": "https://ted.dev",
         "patreon": "https://www.patreon.com/jitterted",
         "github": "https://www.github.com/tedyoung"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "teej_dev",
+      "aka": "",
       "topics": [
         "Rust",
         "Ruby",
@@ -5164,11 +5165,11 @@
         "twitter": "https://twitter.com/teej_dv",
         "youtube": "https://www.youtube.com/@teej_dv",
         "github": "https://github.com/tjdevries"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "tek256",
+      "aka": "",
       "topics": [
         "Game Engine Development",
         "C",
@@ -5186,11 +5187,11 @@
         "youtube": "https://youtube.com/tek256",
         "website": "https://tek256.com",
         "github": "https://www.github.com/tek256"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Theo",
+      "aka": "",
       "topics": [
         "JavaScript",
         "TypeScript",
@@ -5208,11 +5209,11 @@
         "twitter": "https://twitter.com/t3dotgg",
         "discord": "https://discord.com/invite/xHdCpcPHRE",
         "website": "https://t3.gg/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "ThePrimeagen",
+      "aka": "",
       "topics": [
         "Golang",
         "JavaScript",
@@ -5231,11 +5232,11 @@
         "twitter": "https://twitter.com/ThePrimeagen",
         "github": "https://github.com/ThePrimeagen",
         "insta": "https://instagram.com/ThePrimeagen"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Thomas Soerensen",
+      "aka": "",
       "topics": [
         "Golang",
         "PHP (Laravel)",
@@ -5252,11 +5253,11 @@
         "twitter": "https://twitter.com/DOMAS_89",
         "github": "https://github.com/ThomasBS",
         "website": "https://www.thomasbs.com"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Thorsten Lorenz",
+      "aka": "",
       "topics": [
         "Node.js",
         "Module Development",
@@ -5276,11 +5277,11 @@
         "github": "https://github.com/thlorenz",
         "website": "http://thlorenz.com/",
         "patreon": "https://www.patreon.com/thlorenz"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Tierney Cyren",
+      "aka": "",
       "topics": [
         "Node.js",
         "Node.js Community Committee",
@@ -5299,11 +5300,11 @@
         "github": "https://github.com/bnb",
         "instagram": "https://instagram.com/bitandbang",
         "website": "https://bnb.im/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Tim Ermilov",
+      "aka": "",
       "topics": [
         "OSS",
         "building things with JavaScript",
@@ -5324,11 +5325,11 @@
         "twitter": "https://twitter.com/yamalight",
         "github": "https://github.com/yamalight",
         "medium": "https://medium.com/@yamalight"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Tim Yuen",
+      "aka": "",
       "topics": [
         "Game development",
         "Godot",
@@ -5346,11 +5347,11 @@
         "twitter": "https://twitter.com/fakefirefly",
         "github": "https://github.com/you-win",
         "website": "https://timothyyuen.io/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Tracy and Matt",
+      "aka": "",
       "topics": [
         "Node.js",
         "Javascript",
@@ -5380,11 +5381,11 @@
         "github": "https://github.com/tracy-and-matt",
         "repl.it": "https://replit.com/@TracyAndMatt",
         "reddit": "https://www.reddit.com/user/tracy_and_matt"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Trezy",
+      "aka": "",
       "topics": [
         "JavaScript",
         "Node.js",
@@ -5400,11 +5401,11 @@
         }
       ],
       "languages": [],
-      "links": {},
-      "aka": ""
+      "links": {}
     },
     {
       "name": "TrshPuppy",
+      "aka": "",
       "topics": [
         "Security",
         "JavaScript",
@@ -5418,11 +5419,11 @@
         }
       ],
       "languages": [],
-      "links": {},
-      "aka": ""
+      "links": {}
     },
     {
       "name": "Tsoding",
+      "aka": "",
       "topics": [
         "Game Development",
         "Functional Programming",
@@ -5447,11 +5448,11 @@
         "github": "https://github.com/tsoding",
         "patreon": "https://www.patreon.com/tsoding",
         "website": "https://tsoding.github.io/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "TutorExilius",
+      "aka": "",
       "topics": [
         "C++",
         "Python",
@@ -5476,11 +5477,11 @@
         "facebook": "https://facebook.com/tutorexilius",
         "instagram": "https://www.instagram.com/tutorexilius",
         "website": "https://www.cplusplus-aufgaben.de"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Tyler Leonhardt",
+      "aka": "",
       "topics": [
         "PowerShell",
         "C#",
@@ -5499,11 +5500,11 @@
         "twitter": "https://twitter.com/TylerLeonhardt",
         "github": "https://github.com/TylerLeonhardt",
         "website": "https://TylerLeonhardt.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Unspecified",
+      "aka": "Clark Sell",
       "topics": [
         "Svelte",
         "React Node.js",
@@ -5523,11 +5524,11 @@
       "links": {
         "twitter": "https://twitter.com/csell5",
         "github": "https://github.com/hellounspecified"
-      },
-      "aka": "Clark Sell"
+      }
     },
     {
       "name": "Velopman",
+      "aka": "",
       "topics": [
         "Game development",
         "Godot"
@@ -5545,11 +5546,11 @@
         "twitter": "https://twitter.com/velopman",
         "github": "https://github.com/velopman",
         "youtube": "https://www.youtube.com/channel/UCxaLVTBMdTZBZsQYCK4MKEg"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Vogue and Code",
+      "aka": "April Speight",
       "topics": [
         "Mixed Reality Toolkit",
         "Mixed Reality",
@@ -5570,11 +5571,11 @@
         "twitter": "https://twitter.com/VogueandCode",
         "github": "http://github.com/aprilspeight",
         "website": "http://www.vogueandcode.com/"
-      },
-      "aka": "April Speight"
+      }
     },
     {
       "name": "whitep4nth3r",
+      "aka": "",
       "topics": [
         "JavaScript",
         "TypeScript",
@@ -5599,11 +5600,11 @@
         "github": "https://github.com/whitep4nth3r",
         "twitter": "https://twitter.com/whitep4nth3r",
         "website": "https://whitep4nth3r.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "WindybeardGames",
+      "aka": "",
       "topics": [
         "ClickTeam Fusion",
         "PhotoShop",
@@ -5625,11 +5626,11 @@
         "patreon": "https://www.patreon.com/Windybeardgames",
         "twitter": "https://twitter.com/WindybeardGames",
         "website": "http://windybeard.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Shawn Wildermuth",
+      "aka": "",
       "topics": [
         "Vue",
         "TailwindCSS",
@@ -5648,11 +5649,11 @@
       "links": {
         "twitter": "https://twitter.com/shawnwildermuth",
         "website": "http://wildermuth.com/"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Yosh",
+      "aka": "",
       "topics": [
         "OSS maintenance",
         "Tooling Development",
@@ -5670,11 +5671,11 @@
       "links": {
         "twitter": "https://twitter.com/yoshuawuyts",
         "github": "https://github.com/yoshuawuyts"
-      },
-      "aka": ""
+      }
     },
     {
       "name": "Zorchenhimer",
+      "aka": "",
       "topics": [
         "6502 NES Assembly",
         "Golang"
@@ -5691,8 +5692,7 @@
         "github": "https://github.com/zorchenhimer",
         "website": "https://zorchenhimer.com/",
         "youtube": "https://www.youtube.com/c/Zorchenhimer"
-      },
-      "aka": ""
+      }
     }
   ]
 }
