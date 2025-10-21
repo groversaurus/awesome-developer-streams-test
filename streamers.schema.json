@@ -28,6 +28,10 @@
             "type": "string",
             "description": "Name or handle of the streamer"
           },
+          "aka": {
+            "type": "string",
+            "description": "Also known as - real name or alternative name extracted from parentheses in the name field"
+          },
           "topics": {
             "type": "array",
             "description": "Topics and technologies the streamer covers",
@@ -70,7 +74,7 @@
             }
           }
         },
-        "required": ["name", "topics", "streaming_platforms", "languages", "links"]
+        "required": ["name", "aka", "topics", "streaming_platforms", "languages", "links"]
       }
     }
   },
