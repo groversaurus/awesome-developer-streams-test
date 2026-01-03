@@ -9,7 +9,7 @@ The JSON file contains:
 {
   "version": "1.0",
   "generated": "2025-10-14",
-  "source": "https://github.com/groversaurus/awesome-developer-streams",
+  "source": "https://github.com/groversaurus/awesome-developer-streams-test",
   "streamers": [
     {
       "name": "Streamer Name",

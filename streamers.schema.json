@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/groversaurus/awesome-developer-streams/streamers.schema.json",
+  "$id": "https://github.com/groversaurus/awesome-developer-streams-test/streamers.schema.json",
   "title": "Awesome Developer Streams",
   "description": "JSON formatted version of the awesome-developer-streams README.md",
   "type": "object",
